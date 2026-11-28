@@ -1,8 +1,8 @@
 {
- "https://nicedevelopments.github.io/haushaltsbuch/": "3ebb76eebd19d5a3e82a52cdb910fc6e643c43ecd61caf57babd4584c22452f2",
+ "https://nicedevelopments.github.io/haushaltsbuch/": "2037ec5bfe7b6e9518896112da028896cb96ba2a21295630a239d182c0cb34d9",
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/": "9308271740b9c44c2c6c3d4dcac4cbc5091c385d977747c4aaa3eb9d077edff7",
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/50-30-20-regel/": "57a5ff29cd41fc69246c403448f7dcc7051b1a222a7e08ecc6543f9687888931",
- "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/abos-finden-und-kuendigen/": "3993d7cc679a00cacc367e3971bbfae85b2b252a1f52213bdf0872d9b3863113",
+ "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/abos-finden-und-kuendigen/": "9ea1860b39d45197d383b72333f024c6dc603aad5911050b82d2ec8c32eef2ca",
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/budget-ab-gehaltseingang/": "1222df961693fc8b4e2513e527b8de78b0f836ac3c3668c15310339ee80305d7",
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/budget-methoden/": "09f44041ef73e2f5f162e2cb900fc29288e54686eba5e554704bb5061b839f42",
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/budget-unregelmaessiges-einkommen/": "ed9cd701eea9190c616f4d5e7e7a954f1572fd0120bd6cf88dd44a03fb58c794",
@@ -31,7 +31,7 @@
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/wie-viel-geld-fuer/": "4e2b42d72c498d6a58c629d45efb78530d1dfb48b43f9e5a0b46a678e1f65a7b",
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/wie-viel-miete/": "e7be65eb94453fe87213d58b525057c073a0f96929f2747b0ffc6732e123431e",
  "https://nicedevelopments.github.io/haushaltsbuch/anleitungen/wie-viel-sollte-man-sparen/": "dff93c0f700dd093edf539aeeef8383af38485fe75387aacb24676c75cf006ed",
- "https://nicedevelopments.github.io/haushaltsbuch/en/": "b70b5392ca12ba3a1dc126da53b3117ae69759c32b3fdbd3fe9d4ccc69e64a5c",
+ "https://nicedevelopments.github.io/haushaltsbuch/en/": "cc46ddc6b5e6945900369a6d8f26d5fdba59724a35148278f39b27516bb10153",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/": "bbad5054e6144eae88da8b3bac33d5653c4284bbc8a4d9639250787f3c0b9a07",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/50-30-20-rule/": "b11128fc71110a19aca3dd76b61ec8d4e2f66092b817545e091961fd48d6fc64",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/budget-app-without-bank-account/": "ef5ffaa9bea5619b401d11c380b0224bad3997510d3b1c9b6fffca5a2a053148",
@@ -43,7 +43,7 @@
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/budget-on-a-low-income/": "50e18b1054322e4997328d173e90c44fa64d3d9d3724a1b6276b18e90532aefc",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/budgeting-for-couples/": "72ef6479f9c399743f960de5927ef9601cc97b4c4c0f8b80de8f702a0cf3a9a8",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/budgeting-methods/": "426c1a39e3c4dbabacc67ab7d1f702eb5275142fec1de349ee9244961d505452",
- "https://nicedevelopments.github.io/haushaltsbuch/en/guides/cancel-subscriptions/": "ff7a1635e3cd0cb13a542c5551856e0df1fd074abf288c14ac2d2a3bbf1c4a92",
+ "https://nicedevelopments.github.io/haushaltsbuch/en/guides/cancel-subscriptions/": "5c92d562e2cc4dfec3dcaa5805b40ca059ebc5b5129dd6d6ca72cbcd636d5fef",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/control-costs/": "11ff336db7e6da80b06ffd6ef9e5c55f598d09739138d032d8edec57fe837e60",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/emergency-fund-how-much/": "7c9aee0f60643de10dc6383de5d383e72cf59b53bd658af11877453eb8745443",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/envelope-budgeting/": "93e976f50c1a70492e2f5be3e2b938d61a2f5217f577d25091e660ec541a2ef1",
@@ -63,7 +63,7 @@
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/stop-impulse-buying/": "2a7f74562fbb22d64965e433dcb0efe01679413c3f81646966718bbbb9a67e6a",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/what-receipts-to-keep/": "57606b35a382e67e7a310aa5dd8d690ffd2168ca6c0f1f613808d8b4559c1548",
  "https://nicedevelopments.github.io/haushaltsbuch/en/guides/yearly-expenses-monthly-budget/": "6c5425aaac707c9608052ed38c3ecf6c33ad07cf2184e2134fe5949513d6cd12",
- "https://nicedevelopments.github.io/haushaltsbuch/es/": "5ce3b771a2413ae84bf2fd0f9dc76bc8e9a566e3af2054e8e6e82b7821a909d3",
- "https://nicedevelopments.github.io/haushaltsbuch/id/": "fa07811a0ca418b47eab66b55df7c8a4122c808da0e115221ba2d4031aafadd9",
- "https://nicedevelopments.github.io/haushaltsbuch/pt/": "3b19baa4fd98a7543e4f4c5fab6851e22260bbea04eac52591fc2f2d9b927a44"
+ "https://nicedevelopments.github.io/haushaltsbuch/es/": "01e30b275547722eaa6194f43cb18618db058d1d0f519c11bc01df64ff8ac177",
+ "https://nicedevelopments.github.io/haushaltsbuch/id/": "a8f0f06c42086db44332b60b07ca8bddd5ed8ece41791c07c89f7ae763da5606",
+ "https://nicedevelopments.github.io/haushaltsbuch/pt/": "00718ad40b57e492b09760b6a27afc6ab2ed02bf5f5aba5758f611f805d41435"
 }
