@@ -650,7 +650,7 @@ GUIDES = [
         "app": {
             "h2": "Subscriptions in Simple Household Budget",
             "body": [
-                "In the app, subscriptions are fixed costs. Setup already suggests items such as music streaming, video streaming or gym behind the plus button; later you add them under **Settings → Income and fixed costs** – monthly, quarterly or yearly with a due date. For each one you choose whether it counts **This month already** or **From next month**; after that the app deducts it by itself.",
+                "In the app, subscriptions are fixed costs. Setup already suggests items such as music streaming, video streaming or gym behind the plus button; later you add them under **Settings → Income and fixed costs** – monthly, yearly or, say, “every 3 months”, with a due date. For each one you choose whether it counts **This month already** or **From next month**; after that the app deducts it by itself.",
                 "When you cancel one, remove the item; from the next period the large number on the home screen shows how much more you have each month.",
             ],
         },

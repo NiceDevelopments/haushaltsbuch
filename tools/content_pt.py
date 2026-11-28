@@ -66,7 +66,7 @@ C = {
              "shot": "pt-receipt.webp"},
             {"kicker": "Custos fixos", "h2": "Anote uma vez e esqueça",
              "body": ["Aluguel, luz, seguro, assinaturas: na configuração o app pergunta um item de cada vez – se você não tem, deixa em branco. Custos anuais, como o IPVA ou um seguro, ganham uma data de vencimento.",
-                      "Daí em diante o app desconta sozinho seus custos fixos todo mês. O número grande da tela inicial é o que realmente sobra."],
+                      "Daí em diante o app desconta sozinho seus custos fixos todo mês. O número grande da tela inicial é o que realmente sobra. Contas que vêm só de tempos em tempos, por exemplo “a cada 3 meses”, também entram certinho no cálculo."],
              "shot": "meter"},
             {"kicker": "Análise", "h2": "O mês inteiro em três números",
              "body": ["Gasto, restante e média por dia. Além disso, um gráfico por dia e a composição do seu mês: renda, custos fixos, para gastar.",

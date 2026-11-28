@@ -63,7 +63,7 @@ C = {
              "shot": "en-receipt.webp"},
             {"kicker": "Fixed costs", "h2": "Enter them once, then forget them",
              "body": ["Rent, electricity, insurance, subscriptions: during setup the app asks for one item at a time – leave it empty if you don't have it. Yearly costs such as liability insurance get a due date.",
-                      "From then on the app deducts your fixed costs every month by itself. The large number on the home screen is what you really have left."],
+                      "From then on the app deducts your fixed costs every month by itself. The large number on the home screen is what you really have left. Bills that only come every few months – say “every 3 months” – are taken into account too."],
              "shot": "meter"},
             {"kicker": "Analysis", "h2": "The whole month in three numbers",
              "body": ["Spent, left, average per day. Plus a chart by day and the breakdown of your month: income, fixed costs, to spend.",

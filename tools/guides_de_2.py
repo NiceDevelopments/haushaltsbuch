@@ -657,7 +657,7 @@ GUIDES = [
         "app": {
             "h2": "Abos im Einfachen Haushaltsbuch",
             "body": [
-                "Abos gehören in der App zu den Fixkosten. Schon die Einrichtung schlägt hinter dem Plus Posten wie Musik-Streaming, Video-Streaming oder Fitnessstudio vor. Später ergänzt du Abos unter **Einstellungen → Einnahmen und Fixkosten** – monatlich, vierteljährlich oder jährlich mit Fälligkeitsdatum. Dabei wählst du jeweils, ob das Abo **Schon diesen Monat** oder **Ab nächstem Monat** zählt; danach zieht die App es selbst ab.",
+                "Abos gehören in der App zu den Fixkosten. Schon die Einrichtung schlägt hinter dem Plus Posten wie Musik-Streaming, Video-Streaming oder Fitnessstudio vor. Später ergänzt du Abos unter **Einstellungen → Einnahmen und Fixkosten** – monatlich, jährlich oder etwa „alle 3 Monate“, mit Fälligkeitsdatum. Dabei wählst du jeweils, ob das Abo **Schon diesen Monat** oder **Ab nächstem Monat** zählt; danach zieht die App es selbst ab.",
                 "Kündigst du ein Abo, entfernst du den Posten. Er zählt ab dem nächsten Zeitraum nicht mehr – dann zeigt die große Zahl, was dir zusätzlich bleibt.",
             ],
         },

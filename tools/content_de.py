@@ -71,7 +71,7 @@ C = {
              "shot": "de-kassenzettel.webp"},
             {"kicker": "Fixkosten", "h2": "Einmal eintragen, dann vergessen",
              "body": ["Miete, Strom, Versicherungen, Abos: Bei der Einrichtung fragt die App Posten für Posten nach dem Betrag – was du nicht hast, lässt du leer. Jährliche Kosten wie die Haftpflichtversicherung bekommen ein Fälligkeitsdatum.",
-                      "Danach zieht die App die Fixkosten jeden Monat selbst ab. Die große Zahl auf dem Startbildschirm ist das, was dir wirklich bleibt."],
+                      "Danach zieht die App die Fixkosten jeden Monat selbst ab. Die große Zahl auf dem Startbildschirm ist das, was dir wirklich bleibt. Auch was nur alle paar Monate kommt, zum Beispiel „alle 3 Monate“, rechnet die App richtig ein."],
              "shot": "meter"},
             {"kicker": "Auswertung", "h2": "Der ganze Monat in drei Zahlen",
              "body": ["Ausgegeben, übrig, pro Tag im Schnitt. Dazu ein Diagramm nach Tagen und darunter, wie sich dein Monat zusammensetzt: Einnahmen, Fixkosten, zum Ausgeben.",

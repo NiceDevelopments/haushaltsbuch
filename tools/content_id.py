@@ -64,7 +64,7 @@ C = {
              "shot": "id-history.webp"},
             {"kicker": "Biaya tetap", "h2": "Cukup dicatat sekali, lalu lupakan",
              "body": ["Sewa, listrik, asuransi, langganan: saat pengaturan awal aplikasi menanyakan satu per satu – kosongkan saja kalau tidak punya. Biaya tahunan, misalnya asuransi atau pajak kendaraan, diberi tanggal jatuh tempo.",
-                      "Setelah itu aplikasi sendiri yang memotong biaya tetapmu setiap bulan. Angka besar di layar utama adalah sisa uangmu yang sebenarnya."],
+                      "Setelah itu aplikasi sendiri yang memotong biaya tetapmu setiap bulan. Angka besar di layar utama adalah sisa uangmu yang sebenarnya. Biaya yang datang hanya tiap beberapa bulan, misalnya “setiap 3 bulan”, juga dihitung dengan benar."],
              "shot": "meter"},
             {"kicker": "Analisis", "h2": "Satu bulan dalam tiga angka",
              "body": ["Terpakai, sisa, rata-rata per hari. Ditambah grafik per hari dan rincian bulanmu: pemasukan, biaya tetap, untuk dibelanjakan.",

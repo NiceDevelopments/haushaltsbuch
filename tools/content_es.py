@@ -66,7 +66,7 @@ C = {
              "shot": "es-receipt.webp"},
             {"kicker": "Gastos fijos", "h2": "Se apuntan una vez y te olvidas",
              "body": ["Alquiler, luz, seguros, suscripciones: al configurarla, la app te los pregunta uno por uno; si no tienes alguno, lo dejas vacío. Los gastos anuales, como un seguro, llevan su fecha de vencimiento.",
-                      "A partir de ahí la app descuenta sola tus gastos fijos cada mes. El número grande de la pantalla principal es lo que de verdad te queda."],
+                      "A partir de ahí la app descuenta sola tus gastos fijos cada mes. El número grande de la pantalla principal es lo que de verdad te queda. También tiene en cuenta los gastos que llegan solo cada pocos meses, por ejemplo «cada 3 meses»."],
              "shot": "meter"},
             {"kicker": "Análisis", "h2": "Todo el mes en tres números",
              "body": ["Gastado, disponible y media por día. Además, un gráfico por día y el desglose de tu mes: ingresos, gastos fijos, para gastar.",
