@@ -657,7 +657,7 @@ GUIDES = [
         "app": {
             "h2": "Abos im Einfachen Haushaltsbuch",
             "body": [
-                "Abos gehören in der App zu den Fixkosten. Schon die Einrichtung schlägt hinter dem Plus Posten wie Musik-Streaming, Video-Streaming oder Fitnessstudio vor. Später ergänzt du Abos unter **Einstellungen → Einnahmen und Fixkosten** – monatlich, jährlich oder etwa „alle 3 Monate“, mit Fälligkeitsdatum. Dabei wählst du jeweils, ob das Abo **Schon diesen Monat** oder **Ab nächstem Monat** zählt; danach zieht die App es selbst ab.",
+                "Abos gehören in der App zu den Fixkosten. Schon die Einrichtung schlägt hinter dem Plus Posten wie Musik-Streaming, Video-Streaming oder Fitnessstudio vor. Später ergänzt du Abos im **Verlauf** unter dem Reiter **Fix** – monatlich, jährlich oder etwa „alle 3 Monate“, mit Fälligkeitsdatum. Dabei wählst du jeweils, ob das Abo **Schon diesen Monat** oder **Ab nächstem Monat** zählt; danach zieht die App es selbst ab.",
                 "Kündigst du ein Abo, entfernst du den Posten. Er zählt ab dem nächsten Zeitraum nicht mehr – dann zeigt die große Zahl, was dir zusätzlich bleibt.",
             ],
         },
@@ -944,7 +944,7 @@ GUIDES = [
         "app": {
             "h2": "Mit dem Einfachen Haushaltsbuch",
             "body": [
-                "Trag die Sparrate als festen Posten bei den Fixkosten ein – bei der Einrichtung oder später unter **Einstellungen → Einnahmen und Fixkosten**; dort wählst du, ob sie **Schon diesen Monat** oder **Ab nächstem Monat** zählt. Danach ist sie in jedem Monat vom ersten Tag an aus dem verfügbaren Geld heraus, und die große Zahl zeigt nur, was du wirklich ausgeben kannst.",
+                "Trag die Sparrate als festen Posten bei den Fixkosten ein – bei der Einrichtung oder später im **Verlauf** unter dem Reiter **Fix**; dort wählst du, ob sie **Schon diesen Monat** oder **Ab nächstem Monat** zählt. Danach ist sie in jedem Monat vom ersten Tag an aus dem verfügbaren Geld heraus, und die große Zahl zeigt nur, was du wirklich ausgeben kannst.",
                 "Am Monatsende steht in der Auswertung, was übrig ist. Überweist du den Rest aufs Sparkonto, lass **Plus mitnehmen** in den Einstellungen aus – sonst rechnet die App im nächsten Monat mit Geld, das schon weg ist.",
             ],
         },

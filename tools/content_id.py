@@ -59,7 +59,7 @@ C = {
         ],
         "features": [
             {"kicker": "Catat", "h2": "Satu pengeluaran, dua ketukan",
-             "body": ["Ketik nominal, ketuk Simpan – tidak ada lagi yang wajib. Kategori, keterangan, tanggal, dan catatan bersifat opsional dan bisa ditambahkan nanti.",
+             "body": ["Ketik nominal, ketuk Simpan – tidak ada lagi yang wajib. Kategori, keterangan, dan tanggal bersifat opsional dan bisa ditambahkan nanti.",
                       "Begitu disimpan, muncul **Urungkan**, kalau-kalau kamu salah ketik. Pengeluaran yang terlupa bisa ditambahkan nanti di riwayat, lengkap dengan tanggal dan jam."],
              "shot": "id-history.webp"},
             {"kicker": "Biaya tetap", "h2": "Cukup dicatat sekali, lalu lupakan",
@@ -78,7 +78,7 @@ C = {
             "points": [
                 "**Satu kolom wajib per pengeluaran.** Nominalnya – yang lain opsional.",
                 "**Satu angka, bukan dasbor.** Layar utama menunjukkan sisa uang yang masih tersedia bulan ini – biaya tetap sudah dipotong.",
-                "**Yang jarang dipakai, belakangan.** Aplikasi tidak menanyakan tanggal atau catatan saat kamu mencatat pengeluaran – tambahkan nanti kalau perlu.",
+                "**Yang jarang dipakai, belakangan.** Aplikasi tidak menanyakan tanggal saat kamu mencatat pengeluaran – ubah nanti di catatannya kalau perlu.",
                 "**Tidak ada yang perlu diurus.** Tanpa akun, tanpa kata sandi, tanpa koneksi ke bank, tanpa langganan.",
             ],
             "more": "Metodenya, dengan atau tanpa aplikasi (bahasa Inggris): [How to keep a simple household budget](/en/guides/simple-household-budget/).",
@@ -110,7 +110,7 @@ C = {
             ["Apakah saya perlu akun atau data bank?",
              ["Tidak. Tidak ada login dan tidak ada koneksi ke bank. Kamu sendiri yang mencatat pemasukan, biaya tetap, dan pengeluaran, dan semuanya tetap di HP-mu."]],
             ["Apakah setiap pengeluaran harus diberi kategori?",
-             ["Tidak. Hanya nominal yang wajib. Kategori, keterangan, dan catatan bersifat opsional. Saat kamu mengetik keterangan, aplikasi menyarankan kategori yang cocok – dipelajari dari catatanmu sendiri, hanya di perangkat, dan bisa dimatikan."]],
+             ["Tidak. Hanya nominal yang wajib. Kategori dan keterangan bersifat opsional. Saat kamu mengetik keterangan, aplikasi menyarankan kategori yang cocok – dipelajari dari catatanmu sendiri, hanya di perangkat, dan bisa dimatikan."]],
             ["Bisakah saya memakai aplikasi di dua HP?",
              ["Tidak. Karena tidak ada cloud dan tidak ada server, aplikasi tidak menyinkronkan data antarperangkat. Itulah harga yang dibayar agar angka-angkamu tidak pernah keluar dari HP-mu."]],
             ["Apa yang terjadi dengan uang sisa di akhir bulan?",

@@ -78,7 +78,7 @@ GUIDES = [
         "app": {
             "h2": "With Simple Household Budget",
             "body": [
-                "The app doesn't split into percentage pots – it keeps it simpler: income minus fixed costs is your monthly budget. Add your savings as a fixed item – during setup, or later under **Settings → Income and fixed costs**, where you choose whether it counts **This month already** or **From next month**. From then on they're out of the available money on the first day of every month – exactly the order the rule asks for.",
+                "The app doesn't split into percentage pots – it keeps it simpler: income minus fixed costs is your monthly budget. Add your savings as a fixed item – during setup, or later on the **Fixed** tab in **History**, where you choose whether it counts **This month already** or **From next month**. From then on they're out of the available money on the first day of every month – exactly the order the rule asks for.",
                 "What's left shows as the large number on the home screen, and every expense comes off it right away.",
             ],
         },
@@ -650,7 +650,7 @@ GUIDES = [
         "app": {
             "h2": "Subscriptions in Simple Household Budget",
             "body": [
-                "In the app, subscriptions are fixed costs. Setup already suggests items such as music streaming, video streaming or gym behind the plus button; later you add them under **Settings → Income and fixed costs** – monthly, yearly or, say, “every 3 months”, with a due date. For each one you choose whether it counts **This month already** or **From next month**; after that the app deducts it by itself.",
+                "In the app, subscriptions are fixed costs. Setup already suggests items such as music streaming, video streaming or gym behind the plus button; later you add them on the **Fixed** tab in **History** – monthly, yearly or, say, “every 3 months”, with a due date. For each one you choose whether it counts **This month already** or **From next month**; after that the app deducts it by itself.",
                 "When you cancel one, remove the item; from the next period the large number on the home screen shows how much more you have each month.",
             ],
         },
@@ -944,7 +944,7 @@ GUIDES = [
         "app": {
             "h2": "With Simple Household Budget",
             "body": [
-                "Add your savings as a fixed item – during setup or later under **Settings → Income and fixed costs**, where you choose whether it counts **This month already** or **From next month**. From then on they're out of the available money on the first day of every month, and the large number only shows what you can really spend.",
+                "Add your savings as a fixed item – during setup or later on the **Fixed** tab in **History**, where you choose whether it counts **This month already** or **From next month**. From then on they're out of the available money on the first day of every month, and the large number only shows what you can really spend.",
                 "At month end the analysis shows what's left. If you move the rest to savings, leave **Carry surplus over** switched off in the settings – otherwise the app counts money next month that's already gone.",
             ],
         },
