@@ -1,3 +1,25 @@
+/* Teilen-Knopf (29.11.2026): Web Share, sonst Link kopieren. Ohne JavaScript bleibt er versteckt.
+   Geteilt wird nur die kanonische Adresse, ohne Zusaetze. */
+(function () {
+  var box = document.querySelector(".share"), btn = box && box.querySelector(".share-btn");
+  if (!btn) return;
+  var canon = document.querySelector('link[rel="canonical"]');
+  var url = canon ? canon.href : location.href.split(/[?#]/)[0];
+  if (!navigator.share && !(navigator.clipboard && navigator.clipboard.writeText)) return;
+  box.hidden = false;
+  var msg = box.querySelector(".share-msg");
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).catch(function () {});
+      return;
+    }
+    navigator.clipboard.writeText(url).then(function () {
+      msg.textContent = btn.getAttribute("data-done");
+      setTimeout(function () { msg.textContent = ""; }, 3000);
+    }, function () { msg.textContent = url; });  /* Kopieren verweigert: Link zum Abschreiben zeigen */
+  });
+})();
+
 /* Dezente Bewegung (23.11.2026). Laeuft nur, wenn <html> die Klasse "anim" hat – die setzt ein Einzeiler im
    <head>, ausser bei prefers-reduced-motion. Ohne JavaScript bleibt alles sichtbar und ruhig. */
 (function () {

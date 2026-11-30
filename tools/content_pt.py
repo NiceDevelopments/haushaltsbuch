@@ -34,6 +34,8 @@ C = {
         "app_more": "Controle de gastos do mês: o app em resumo",
         "footer_tag": "Controle de gastos para Android, radicalmente simples.",
         "trademark": "Google Play e Android são marcas da Google LLC.",
+        "share": "Compartilhar",
+        "share_done": "Link copiado",
     },
 
     "home": {

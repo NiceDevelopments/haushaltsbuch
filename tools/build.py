@@ -61,6 +61,8 @@ for _code in LOCALES:
     except ModuleNotFoundError:
         pass
 import bereiche as BR  # noqa: E402  Bereiche der Anleitungen (24.11.2026)
+import sicherung  # noqa: E402  Sicherung (30.11.2026): erst eingebaut, wenn sicherung.LIVE = True
+sicherung.anwenden(C, BR)
 GUIDED = [c for c in LOCALES if C[c]["guides"]]  # Sprachen mit eigenen Anleitungen
 for _code in GUIDED:
     _ohne = [g["id"] for g in C[_code]["guides"] if g["id"] not in BR.HUB_OF]
@@ -161,7 +163,10 @@ def head(code: str, path: str, title: str, desc: str, alts: dict[str, str], extr
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{abs_url('/img/icon-512.png')}">
+<meta property="og:image" content="{abs_url('/img/og-' + code + '.png')}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="{C[code]['og_locale']}">
 <link rel="icon" href="{href('/img/icon-48.png')}" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="{href('/img/icon-180.png')}">
@@ -198,6 +203,7 @@ def footer(code: str) -> str:
     lg = LEGAL[code]
     return f"""
 <footer class="site">
+  <div class="wrap wide share" hidden><button type="button" class="share-btn" data-done="{e(u['share_done'])}">{e(u['share'])}</button> <span class="share-msg" aria-live="polite"></span></div>
   <div class="wrap wide foot">
     <p><strong>{e(C[code]['app_name'])}</strong> · {e(u['footer_tag'])}</p>
     <p><a href="{href(guides_path(code))}">{e(u['guides'])}</a> · <a href="{href(lg['privacy'])}">{e(u['privacy'])}</a> · <a href="{href(lg['imprint'])}" rel="nofollow">{e(u['imprint'])}</a></p>
@@ -305,7 +311,7 @@ def home(code: str) -> str:
     cards = h.get("guide_cards") or [(g["h1"], g["teaser"]) for g in C[gsrc]["guides"]]
     guide_cards = "".join(
         f'<li><a href="{href(guide_path(gsrc, g))}"{"" if gsrc == code else " hreflang=\"en\""}>'
-        f'<b>{e(title)}</b><em>{e(teaser)}</em></a></li>'
+        f'{thumb(g)}<span><b>{e(title)}</b><em>{e(teaser)}</em></span></a></li>'
         for g, (title, teaser) in list(zip(C[gsrc]["guides"], cards))[:HOME_GUIDES])
     graph = {"@context": "https://schema.org", "@graph": [app_ld(code), {
         "@type": "WebSite", "name": c["app_name"], "alternateName": h["alt_names"],
@@ -460,6 +466,14 @@ def rechner(code: str, t: dict) -> str:
       </section>"""
 
 
+def thumb(g: dict) -> str:
+    """Kachelbild links in Anleitungs-Kacheln (seit 29.11.2026, Gideon): img/kacheln/<id>.webp, rein dekorativ."""
+    if (ROOT / "img" / "kacheln" / f"{g['id']}.webp").exists():
+        return (f'<img class="tile-img" src="{href("/img/kacheln/" + g["id"] + ".webp")}" alt="" '
+                f'width="96" height="96" loading="lazy" decoding="async">')
+    return ""
+
+
 def guide_alts(gid: str) -> dict[str, str]:
     return {c: guide_path(c, g) for c in LOCALES if (g := guide_by_id(c, gid))}
 
@@ -544,7 +558,7 @@ def guides_index(code: str) -> str:
     u = c["ui"]
     gi = c["guides_index"]
     alts = {x: guides_path(x) for x in GUIDED}
-    card = lambda g: f'<li><a href="{href(guide_path(code, g))}"><b>{e(g["h1"])}</b><em>{e(g["teaser"])}</em></a></li>'
+    card = lambda g: f'<li><a href="{href(guide_path(code, g))}">{thumb(g)}<span><b>{e(g["h1"])}</b><em>{e(g["teaser"])}</em></span></a></li>'
     cards_html = "".join(
         f'<h2 class="hub-h"><a href="{href(hub_path(code, hb))}">{e(BR.TEXT[code][hb]["name"])}</a></h2>'
         f'<ul class="tiles cols">{"".join(card(g) for g in hub_guides(code, hb))}</ul>'
@@ -572,7 +586,7 @@ def hub_page(code: str, hub: str) -> str:
     path = hub_path(code, hub)
     alts = {x: hub_path(x, hub) for x in GUIDED}
     gs = hub_guides(code, hub)
-    cards = "".join(f'<li><a href="{href(guide_path(code, g))}"><b>{e(g["h1"])}</b><em>{e(g["teaser"])}</em></a></li>'
+    cards = "".join(f'<li><a href="{href(guide_path(code, g))}">{thumb(g)}<span><b>{e(g["h1"])}</b><em>{e(g["teaser"])}</em></span></a></li>'
                     for g in gs)
     others = "".join(f'<li><a href="{href(hub_path(code, hb))}">{e(BR.TEXT[code][hb]["name"])}</a></li>'
                      for hb in BR.ORDER if hb != hub) + f'<li><a href="{href(guides_path(code))}">{e(u["all_guides"])}</a></li>'
@@ -630,7 +644,7 @@ def write(path: str, content: str) -> None:
 
 def main() -> None:
     global STAMP
-    STAMP = hashlib.sha1((ROOT / "css/site.css").read_bytes()).hexdigest()[:8]
+    STAMP = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in ("css/site.css", "js/site.js", "js/rechner.js"))).hexdigest()[:8]  # auch JS, sonst bleibt alte site.js im Cache
     pages: list[tuple[str, dict[str, str]]] = []
     for code in LOCALES:
         write(home_path(code), trennen(code, home(code)))

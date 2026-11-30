@@ -31,19 +31,20 @@
 <main id="main">
   <div class="wrap">
     <h1>Informativa sulla privacy</h1>
-    <p class="stand">Ultimo aggiornamento: 27 novembre 2026 · Fa fede la versione tedesca.</p>
+    <p class="stand">Ultimo aggiornamento: 30 novembre 2026 · Fa fede la versione tedesca.</p>
     <p class="stand"><a href="/haushaltsbuch/datenschutz/" hreflang="de" lang="de">Deutsch</a> · <a href="/haushaltsbuch/privacy/" hreflang="en" lang="en">English</a> · <a href="/haushaltsbuch/privacy/es/" hreflang="es" lang="es">Español</a> · <a href="/haushaltsbuch/privacy/fr/" hreflang="fr" lang="fr">Français</a> · <strong lang="it">Italiano</strong> · <a href="/haushaltsbuch/privacy/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="/haushaltsbuch/privacy/pt/" hreflang="pt" lang="pt">Português</a></p>
 
     <div class="card">
       <h2 style="margin-top:.25rem">In breve</h2>
-      <p><strong>Le tue finanze non lasciano mai il dispositivo.</strong> Entrate, spese fisse, spese, categorie e impostazioni sono salvate solo sul tuo telefono. Non ci sono account, accesso né server proprio.</p>
+      <p><strong>Le tue finanze non lasciano mai il dispositivo da sole.</strong> Entrate, spese fisse, spese, saldi dei conti, categorie e impostazioni sono salvate solo sul tuo telefono. Non ci sono account, accesso né server proprio. Una copia dei tuoi numeri fuori dal telefono esiste solo se crei tu stesso un backup: come file dove lo metti tu oppure, se lo attivi, automaticamente nel tuo account Google.</p>
       <p>Sono integrati tre servizi di Google: <strong>pubblicità</strong> (Google AdMob, finché non la rimuovi), <strong>acquisti</strong> (Google Play) e <strong>richiesta di valutazione</strong> (Google Play). Più sotto trovi cosa riceve ciascuno. La pubblicità non vede nemmeno un numero del tuo budget.</p>
     </div>
 
     <h2>Cosa salva l'app sul tuo dispositivo</h2>
     <ul>
       <li>le tue <strong>entrate e spese fisse</strong> con nome, importo e scadenza</li>
-      <li>le tue <strong>voci</strong> (spese ed entrate una tantum) con importo, data, l'ora di inserimento o quella scelta e, se indicati, descrizione, categoria e nota</li>
+      <li>le tue <strong>voci</strong> (spese ed entrate una tantum) con importo, data, l'ora di inserimento o quella scelta e, se indicati, descrizione e categoria. Le note delle versioni precedenti dell'app restano nella rispettiva voce.</li>
+      <li>i tuoi <strong>saldi dei conti</strong>, se ne inserisci, con importo e data</li>
       <li>le tue <strong>impostazioni</strong>: inizio del budget, riporti, lingua, valuta, elenco delle categorie</li>
       <li>una <strong>bozza non salvata</strong>, per non perdere nulla quando cambi app; viene svuotata dopo oltre tre ore di inattività</li>
       <li>uno <strong>stato di acquisto</strong> in cache (se la pubblicità è rimossa), così che offline non compaiano annunci, e se l'app ha già chiesto una valutazione</li>
@@ -51,8 +52,15 @@
     <p>L'app suggerisce categorie e descrizioni in base a giorno, ora e importo delle voci precedenti. <strong>Questa analisi avviene solo sul dispositivo.</strong> Volutamente non impara dalle voci delicate, e i suggerimenti si possono disattivare nelle impostazioni.</p>
     <h3>Scansione degli scontrini</h3>
     <p>Quando tocchi l'icona della fotocamera, l'app apre la fotocamera e legge lo scontrino direttamente dall'immagine dal vivo: totale, negozio, data e ora. Per questo chiede una volta l'autorizzazione <strong>fotocamera</strong>. In alternativa puoi scegliere una foto dalla galleria; l'app riceve solo quell'immagine.</p>
-    <p>Il riconoscimento del testo (Google ML Kit, fornito tramite i servizi Google Play) funziona <strong>interamente sul dispositivo</strong>. Le immagini non vengono salvate né trasmesse e il testo riconosciuto non viene trasmesso. Nella voce finiscono solo totale, negozio, data e ora, e solo quando salvi. Al salvataggio, l'app ricorda inoltre sul dispositivo alcune parole dell'intestazione dello scontrino (come nome e indirizzo del negozio) per riconoscerlo la volta successiva. I servizi Google Play possono inviare a Google dati tecnici di diagnostica sul riconoscimento del testo (modello del dispositivo, errori, prestazioni), ma nessuna immagine né testo dello scontrino.</p>
-    <p><strong>Nulla di tutto ciò viene trasmesso a noi.</strong> Non abbiamo server e non esiste un account utente. A parte la fotocamera per gli scontrini, l'app non usa microfono, posizione, contatti, conti bancari né i tuoi file, e non invia segnalazioni di errori né statistiche d'uso.</p>
+    <p>Il riconoscimento del testo (Google ML Kit, fornito tramite i servizi Google Play) funziona <strong>interamente sul dispositivo</strong>. Le immagini non vengono salvate né trasmesse e il testo riconosciuto non viene trasmesso. Nella voce finiscono solo totale, negozio, data e ora, e solo quando salvi. Al salvataggio, l'app ricorda inoltre sul dispositivo alcune parole dell'intestazione dello scontrino (come nome e indirizzo del negozio) per riconoscerlo la volta successiva (finiscono al massimo nel tuo backup Android, vedi «Backup»). I servizi Google Play possono inviare a Google dati tecnici di diagnostica sul riconoscimento del testo (modello del dispositivo, errori, prestazioni), ma nessuna immagine né testo dello scontrino.</p>
+    <p><strong>Nulla di tutto ciò viene trasmesso a noi.</strong> Non abbiamo server e non esiste un account utente. A parte la fotocamera per gli scontrini, l'app non usa microfono, posizione, contatti né conti bancari, e non invia segnalazioni di errori né statistiche d'uso. Accede ai tuoi file solo quando scegli tu una foto dello scontrino o salvi o carichi un backup, e in quel caso solo al file che scegli.</p>
+
+    <h3>Backup</h3>
+    <p>In Impostazioni → Backup puoi salvare un backup in un file con «Salva backup». L'app scrive allora in un file entrate, spese fisse, voci e saldi dei conti, oltre all'inizio del budget e ai riporti. Lingua, valuta ed elenco delle categorie non ne fanno parte. Dove salvare il file lo scegli tu nel selettore di file di Android, ad esempio in Download o in uno spazio cloud come Google Drive. <strong>I backup li crei tu; il file si trova solo dove lo salvi.</strong> L'app non lo invia né a noi né ad altri. Se lo salvi in uno spazio cloud, valgono le condizioni e le regole sulla privacy di quel fornitore. Il file non è cifrato: chi può aprirlo può leggere i tuoi numeri. Resta dove si trova finché non lo elimini tu stesso, anche se disinstalli l'app.</p>
+    <p>Con «Carica backup» l'app legge un file di backup scelto da te. Dopo avertelo chiesto, sostituisce con esso entrate, spese fisse, voci, saldi dei conti, inizio del budget e riporti attuali.</p>
+    <p><strong>Automatico con Google:</strong> se nello stesso menu attivi «Automatico con Google», l'app usa il backup di Android. Di serie l'opzione è disattivata. Finché è attiva, Android salva i dati dell'app circa una volta al giorno nel tuo account Google, in un'area privata di Google Drive. Ogni nuovo backup sostituisce il precedente. Se configuri un nuovo telefono con lo stesso account Google o reinstalli l'app, Android ripristina i dati quando installi l'app. Il backup comprende entrate, spese fisse, voci, saldi dei conti, inizio del budget e riporti, l'elenco delle categorie, ciò che hai già fatto nella chiusura del mese, i suggerimenti già visti, le parole che l'app ha memorizzato dai tuoi scontrini, oltre a lingua, valuta e alle altre impostazioni dell'app. Non ne fanno parte i dati della pubblicità, lo stato dell'acquisto, le bozze e la richiesta di valutazione.</p>
+    <p>L'app consente questo backup solo se Android lo <strong>cifra end-to-end</strong>, con il PIN, la sequenza o la password del blocco schermo (da Android 9). Se il telefono non ha un blocco schermo, nel tuo account Google non va nulla. Inoltre il backup deve essere attivo nelle impostazioni di Android. <strong>Noi non riceviamo nulla.</strong> Il fornitore del backup è Google; valgono le sue condizioni e la sua <a href="https://policies.google.com/privacy?hl=it" rel="nofollow noopener">informativa sulla privacy</a>. Puoi disattivarlo in qualsiasi momento nello stesso menu. Un backup già salvato lo gestisci nel tuo account Google, su <a href="https://myaccount.google.com/dashboard/android" rel="nofollow noopener">myaccount.google.com/dashboard/android</a>. Lì Google elimina solo tutto insieme, cioè il backup dell'intero telefono, non solo quello di questa app.</p>
+    <p>Se configuri un nuovo telefono direttamente da quello vecchio con la funzione di trasferimento di Android (via cavo o senza fili, da Android 9), i dati dell'app vengono trasferiti anche loro, anche se l'opzione è disattivata e senza passare da un cloud.</p>
 
     <h2>Pubblicità</h2>
     <p>Non prima del quinto giorno dopo l'installazione, l'app mostra un banner in alto nella schermata iniziale, fornito da <strong>Google AdMob</strong> (Google Mobile Ads SDK), un servizio di Google Ireland Limited, Gordon House, Barrow Street, Dublino 4, Irlanda.</p>
@@ -75,20 +83,20 @@
 
     <h2>Basi giuridiche</h2>
     <ul>
-      <li><strong>Funzioni dell'app:</strong> art. 6, par. 1, lett. b GDPR. Questi dati non lasciano il dispositivo.</li>
+      <li><strong>Funzioni dell'app:</strong> art. 6, par. 1, lett. b GDPR. Questi dati restano sul dispositivo, a meno che tu stesso non crei un backup.</li>
       <li><strong>Pubblicità:</strong> il tuo consenso, art. 6, par. 1, lett. a GDPR e § 25, c. 1 TDDDG (legge tedesca); dove il consenso non è richiesto, gli annunci non personalizzati si basano sul nostro legittimo interesse a finanziare l'app gratuita (art. 6, par. 1, lett. f GDPR).</li>
       <li><strong>Acquisti:</strong> art. 6, par. 1, lett. b GDPR.</li>
       <li><strong>Richiesta di valutazione e questo sito:</strong> art. 6, par. 1, lett. f GDPR.</li>
     </ul>
 
     <h2>Trasferimenti fuori dall'UE</h2>
-    <p>Google può trattare dati di pubblicità, acquisti e valutazioni fuori dall'UE, in particolare negli Stati Uniti. Google LLC è certificata nell'ambito del quadro UE-USA per la protezione dei dati e utilizza inoltre le clausole contrattuali tipo dell'UE.</p>
+    <p>Google può trattare dati di pubblicità, acquisti e valutazioni e, se lo attivi, il backup Android cifrato fuori dall'UE, in particolare negli Stati Uniti. Google LLC è certificata nell'ambito del quadro UE-USA per la protezione dei dati e utilizza inoltre le clausole contrattuali tipo dell'UE.</p>
 
     <h2>Conservazione e backup</h2>
-    <p>I dati restano sul dispositivo finché non li elimini nell'app, disinstalli l'app o ne svuoti la memoria. L'app <strong>non</strong> partecipa al backup automatico di Android sul tuo account Google, quindi le tue finanze non finiscono nel cloud nemmeno così; però vanno perse se disinstalli o cambi dispositivo. Google conserva i dati di pubblicità, acquisti e valutazioni secondo i propri termini.</p>
+    <p>I dati restano sul dispositivo finché non li elimini nell'app, disinstalli l'app o ne svuoti la memoria. L'app <strong>partecipa al backup automatico di Android sul tuo account Google solo se lo attivi</strong> (Impostazioni → Backup → «Automatico con Google»), quindi le tue finanze non finiscono da sole nel cloud. Se disinstalli l'app o cambi dispositivo vanno perse, a meno che prima tu abbia creato un backup o passi direttamente da un telefono all'altro. Un file di backup resta dove l'hai salvato finché non lo elimini tu stesso; nel backup automatico sul tuo account Google ogni nuovo backup sostituisce il precedente. Google conserva i dati di pubblicità, acquisti e valutazioni secondo i propri termini.</p>
 
     <h2>I tuoi diritti</h2>
-    <p>Secondo il GDPR hai diritto di accesso (art. 15), rettifica (art. 16), cancellazione (art. 17), limitazione (art. 18), portabilità (art. 20), opposizione (art. 21) e di revocare il consenso in qualsiasi momento (art. 7, par. 3). Poiché non abbiamo dati su di te, eserciti la maggior parte di questi diritti direttamente sul dispositivo. Puoi presentare reclamo a un'autorità di controllo, ad esempio il <a href="https://www.lfd.niedersachsen.de/" rel="nofollow noopener">Garante per la protezione dei dati della Bassa Sassonia</a>.</p>
+    <p>Secondo il GDPR hai diritto di accesso (art. 15), rettifica (art. 16), cancellazione (art. 17), limitazione (art. 18), portabilità (art. 20), opposizione (art. 21) e di revocare il consenso in qualsiasi momento (art. 7, par. 3). Poiché non abbiamo dati su di te, eserciti la maggior parte di questi diritti direttamente sul dispositivo. I file di backup che hai salvato li elimini tu stesso dove li hai memorizzati. Il backup automatico con Google lo disattivi in Impostazioni → Backup; un backup già salvato lì lo elimini nel tuo account Google (vedi «Backup» sopra), ma solo insieme al resto del backup del telefono. Puoi presentare reclamo a un'autorità di controllo, ad esempio il <a href="https://www.lfd.niedersachsen.de/" rel="nofollow noopener">Garante per la protezione dei dati della Bassa Sassonia</a>.</p>
 
     <h2>Minori</h2>
     <p>L'app non è destinata ai minori. Non raccogliamo consapevolmente dati di minori.</p>

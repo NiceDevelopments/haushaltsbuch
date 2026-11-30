@@ -34,6 +34,8 @@ C = {
         "app_more": "Control de gastos sencillo: la app en resumen",
         "footer_tag": "Control de gastos para Android, radicalmente sencillo.",
         "trademark": "Google Play y Android son marcas de Google LLC.",
+        "share": "Compartir",
+        "share_done": "Enlace copiado",
     },
 
     "home": {

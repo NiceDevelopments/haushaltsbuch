@@ -32,14 +32,16 @@
 <main id="main">
   <div class="wrap">
     <h1>Datenschutzerklärung</h1>
-    <p class="stand">Stand: 27. November 2026</p>
+    <p class="stand">Stand: 30. November 2026</p>
     <p class="stand"><strong lang="de">Deutsch</strong> · <a href="/haushaltsbuch/privacy/" hreflang="en" lang="en">English</a> · <a href="/haushaltsbuch/privacy/es/" hreflang="es" lang="es">Español</a> · <a href="/haushaltsbuch/privacy/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/haushaltsbuch/privacy/it/" hreflang="it" lang="it">Italiano</a> · <a href="/haushaltsbuch/privacy/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="/haushaltsbuch/privacy/pt/" hreflang="pt" lang="pt">Português</a></p>
 
     <div class="card">
       <h2 style="margin-top:.25rem">Kurzfassung</h2>
-      <p><strong>Deine Finanzen verlassen dein Gerät nicht.</strong> Einnahmen, Fixkosten,
-        Ausgaben, Kategorien und Einstellungen speichert die App nur auf deinem Telefon. Es gibt
-        kein Konto, keine Anmeldung und keinen eigenen Server.</p>
+      <p><strong>Deine Finanzen verlassen dein Gerät nicht von selbst.</strong> Einnahmen, Fixkosten,
+        Ausgaben, Kontostände, Kategorien und Einstellungen speichert die App nur auf deinem Telefon. Es gibt
+        kein Konto, keine Anmeldung und keinen eigenen Server. Eine Kopie deiner Zahlen außerhalb des Handys
+        gibt es nur, wenn du selbst eine Sicherung anlegst – als Datei dort, wo du sie hinlegst, oder auf Wunsch
+        automatisch in deinem Google-Konto.</p>
       <p>Drei Dienste von Google sind eingebunden: <strong>Werbung</strong> (Google AdMob, nur
         solange du die Werbung nicht entfernt hast), <strong>Käufe</strong> (Google Play) und die
         <strong>Bitte um eine Bewertung</strong> (Google Play). Was dabei jeweils übertragen wird,
@@ -51,7 +53,8 @@
     <ul>
       <li>deine <strong>Einnahmen und Fixkosten</strong> mit Bezeichnung, Betrag und Termin</li>
       <li>deine <strong>Einträge</strong> (Ausgaben und einmalige Einnahmen) mit Betrag, Datum,
-        der Uhrzeit des Erfassens oder der von dir gewählten Uhrzeit und – falls angegeben – Bezeichnung, Kategorie und Notiz</li>
+        der Uhrzeit des Erfassens oder der von dir gewählten Uhrzeit und – falls angegeben – Bezeichnung und Kategorie. Notizen aus älteren App-Versionen bleiben am Eintrag erhalten.</li>
+      <li>deine <strong>Kontostände</strong>, falls du welche einträgst, mit Betrag und Datum</li>
       <li>deine <strong>Einstellungen</strong>: Budgetbeginn, Überträge, Sprache, Währung, die Liste deiner
         Kategorien</li>
       <li>einen <strong>noch nicht gespeicherten Entwurf</strong>, damit beim Wechseln der App
@@ -76,14 +79,46 @@
       <strong>vollständig auf dem Gerät</strong>. Bilder werden nicht gespeichert und nicht übertragen, erkannter Text wird nicht übertragen. In deinen
       Eintrag übernommen werden nur Betrag, Geschäft, Datum und Uhrzeit, und auch das erst, wenn du speicherst.
       Beim Speichern merkt sich die App außerdem auf dem Gerät einige Wörter aus dem Kopf des Zettels (etwa Name
-      und Anschrift des Geschäfts), um ihn beim nächsten Mal wiederzuerkennen. Die Google-Play-Dienste können technische
+      und Anschrift des Geschäfts), um ihn beim nächsten Mal wiederzuerkennen (sie gehen höchstens in deine eigene Android-Sicherung mit, siehe „Sicherung“). Die Google-Play-Dienste können technische
       Diagnosedaten über das Funktionieren der Texterkennung an Google senden (etwa Gerätemodell,
       Fehler, Leistungswerte), aber keine Bilder und keinen Text vom Kassenzettel.</p>
 
     <h3>Was die App nicht verwendet</h3>
     <p>Außer der Kamera für den Kassenzettel greift die App <strong>nicht</strong> auf Mikrofon,
-      Standort, Kontakte, Bankkonten oder deine Dateien zu. Es gibt keine Anbindung an Banken,
+      Standort, Kontakte oder Bankkonten zu. Auf deine Dateien greift sie nur zu, wenn du selbst ein
+      Foto für den Kassenzettel auswählst oder eine Sicherung speicherst oder lädst – und dann nur auf die eine
+      Datei, die du dafür auswählst. Es gibt keine Anbindung an Banken,
       keine Absturzberichte und keine Nutzungsstatistik.</p>
+
+    <h3>Sicherung</h3>
+    <p>Unter Einstellungen → Sicherung kannst du mit „Sicherung speichern“ eine Sicherung als Datei anlegen. Die App schreibt dann deine Einnahmen,
+      Fixkosten, Einträge und Kontostände sowie Budgetbeginn und Überträge in eine Datei. Sprache, Währung und
+      deine Kategorienliste gehören nicht dazu. Wohin die Datei kommt, wählst du selbst in der Dateiauswahl von
+      Android – zum Beispiel in die Downloads oder in einen Cloud-Speicher wie Google Drive.
+      <strong>Sicherungen erstellst du selbst; die Datei liegt nur dort, wo du sie speicherst.</strong> Die App
+      schickt sie weder an uns noch an andere. Legst du sie in einem Cloud-Speicher ab, gelten dafür die
+      Bedingungen und Datenschutzregeln dieses Anbieters. Die Datei ist nicht verschlüsselt: Wer sie öffnen kann,
+      kann deine Zahlen lesen. Sie bleibt liegen, bis du sie selbst löschst – auch wenn du die App deinstallierst.</p>
+    <p>Mit „Sicherung laden“ liest die App eine Sicherungsdatei ein, die du auswählst. Nach einer Rückfrage
+      ersetzt sie damit deine bisherigen Einnahmen, Fixkosten, Einträge, Kontostände, Budgetbeginn und Überträge.</p>
+    <p><strong>Automatisch über Google:</strong> Schaltest du im selben Menü „Automatisch über Google“ ein, nutzt die
+      App die Sicherung von Android. Ab Werk ist der Schalter aus. Ist er an, sichert Android die App-Daten etwa einmal
+      am Tag in dein Google-Konto, in einen privaten Bereich von Google Drive. Jede neue Sicherung ersetzt die vorige.
+      Richtest du ein neues Handy mit demselben Google-Konto ein oder installierst du die App neu, spielt Android die Daten beim Installieren der App
+      zurück. Mitgesichert werden deine Einnahmen, Fixkosten, Einträge, Kontostände, Budgetbeginn und Überträge, deine
+      Kategorienliste, was du beim Monatsabschluss schon erledigt hast, welche Hinweise du schon gesehen hast, die
+      Wörter, die sich die App von deinen Kassenzetteln gemerkt hat, sowie Sprache, Währung und deine übrigen Einstellungen in der App. Nicht dabei sind die
+      Daten der Werbung, der Kaufstatus, Entwürfe und die Bewertungsbitte.</p>
+    <p>Die App lässt diese Sicherung nur zu, wenn Android sie <strong>Ende-zu-Ende verschlüsselt</strong> – mit der
+      PIN, dem Muster oder dem Passwort deiner Displaysperre (ab Android 9). Hat dein Handy keine Displaysperre, geht
+      nichts in dein Google-Konto. Außerdem muss die Sicherung in den Android-Einstellungen eingeschaltet sein.
+      <strong>Wir erhalten davon nichts.</strong> Anbieter der Sicherung ist Google; es gelten die Bedingungen und die
+      <a href="https://policies.google.com/privacy?hl=de" rel="nofollow noopener">Datenschutzerklärung von Google</a>.
+      Ausschalten kannst du sie jederzeit im selben Menü. Eine schon gespeicherte Sicherung verwaltest du in deinem
+      Google-Konto unter <a href="https://myaccount.google.com/dashboard/android" rel="nofollow noopener">myaccount.google.com/dashboard/android</a>. Google löscht dort nur alles zusammen –
+      also die Sicherung des ganzen Handys, nicht nur die dieser App.</p>
+    <p>Richtest du ein neues Handy mit der Übertragungsfunktion von Android direkt vom alten aus ein (per Kabel oder
+      Funk, ab Android 9), kommen die Daten der App dabei mit – auch bei ausgeschaltetem Schalter und ohne Umweg über eine Cloud.</p>
 
     <h2>Werbung</h2>
     <p>Frühestens ab dem fünften Tag nach der Installation zeigt die App oben auf dem Startbildschirm einen
@@ -153,8 +188,9 @@
 
     <h2>Rechtsgrundlagen</h2>
     <ul>
-      <li><strong>Funktionen der App</strong> (Einträge, Budget, Vorschläge, Kassenzettel lesen, Einstellungen):
-        Art. 6 Abs. 1 lit. b DSGVO. Diese Daten verlassen dein Gerät nicht.</li>
+      <li><strong>Funktionen der App</strong> (Einträge, Budget, Vorschläge, Kassenzettel lesen, Einstellungen, Sicherung):
+        Art. 6 Abs. 1 lit. b DSGVO. Diese Daten bleiben auf deinem Gerät, außer du legst selbst eine
+        Sicherung an.</li>
       <li><strong>Werbung:</strong> deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und, soweit
         auf dein Gerät zugegriffen wird, § 25 Abs. 1 TDDDG. Wo keine Einwilligung vorgeschrieben
         ist, stützt sich die Auslieferung nicht personalisierter Werbung auf unser berechtigtes
@@ -166,7 +202,8 @@
     </ul>
 
     <h2>Übermittlung in Drittländer</h2>
-    <p>Google kann Daten aus Werbung, Käufen und Bewertungen auch außerhalb der EU verarbeiten,
+    <p>Google kann Daten aus Werbung, Käufen und Bewertungen sowie – wenn du sie einschaltest – die
+      verschlüsselte Android-Sicherung auch außerhalb der EU verarbeiten,
       insbesondere in den USA. Google LLC ist unter dem EU-US Data Privacy Framework zertifiziert;
       ergänzend setzt Google die Standardvertragsklauseln der EU-Kommission ein.</p>
 
@@ -174,9 +211,12 @@
     <ul>
       <li><strong>Daten auf dem Gerät</strong> bleiben, bis du sie in der App löschst, die App
         deinstallierst oder in den Android-Einstellungen ihren Speicher leerst.</li>
-      <li>Die App nimmt <strong>nicht</strong> an der automatischen Android-Sicherung in deinem
-        Google-Konto teil. Deine Finanzen landen also auch auf diesem Weg nicht in einer Cloud —
-        bei Deinstallation oder Gerätewechsel sind sie allerdings weg.</li>
+      <li>Die App nimmt an der automatischen Android-Sicherung in deinem Google-Konto <strong>nur teil, wenn du
+        es einschaltest</strong> (Einstellungen → Sicherung → „Automatisch über Google“). Deine Finanzen landen also
+        nicht von selbst in einer Cloud. Bei Deinstallation oder Gerätewechsel sind sie weg, außer du hast vorher eine
+        Sicherung angelegt oder ziehst direkt von Handy zu Handy um.</li>
+      <li>Eine <strong>Sicherungsdatei</strong> bleibt dort liegen, wo du sie gespeichert hast, bis du sie selbst löschst.
+        Bei der automatischen Sicherung in deinem Google-Konto ersetzt jede neue Sicherung die vorige.</li>
       <li><strong>Werbe-, Kauf- und Bewertungsdaten</strong> speichert Google nach seinen eigenen
         Fristen; siehe die verlinkte Datenschutzerklärung von Google.</li>
       <li>Bei uns selbst wird nichts gespeichert. Schreibst du uns eine E-Mail, bewahren wir sie
@@ -193,7 +233,10 @@
       (Art. 7 Abs. 3).</p>
     <p>Weil wir selbst keine Daten über dich haben, übst du die meisten dieser Rechte unmittelbar
       auf deinem Gerät aus: Einträge änderst oder löschst du in der App, alles zusammen
-      verschwindet mit der Deinstallation. Die Werbe-Einwilligung änderst du unter
+      verschwindet vom Gerät mit der Deinstallation. Sicherungsdateien, die du gespeichert hast, löschst du selbst an
+      ihrem Speicherort. Die automatische Sicherung über Google schaltest du unter Einstellungen → Sicherung aus;
+      eine dort schon gespeicherte Sicherung löschst du in deinem Google-Konto (siehe Abschnitt „Sicherung“) –
+      allerdings nur zusammen mit der übrigen Sicherung deines Handys. Die Werbe-Einwilligung änderst du unter
       Einstellungen → Werbung → „Datenschutz bei Werbung". Für Daten, die Google in eigener
       Verantwortung verarbeitet, kannst du dich auch direkt an Google wenden. Für alles Weitere
       schreib uns.</p>

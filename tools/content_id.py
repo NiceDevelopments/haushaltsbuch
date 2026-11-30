@@ -37,6 +37,8 @@ C = {
         "app_more": "Anggaran Rumah Tangga Simpel – sekilas tentang aplikasinya",
         "footer_tag": "Catatan keuangan untuk Android, benar-benar simpel.",
         "trademark": "Google Play dan Android adalah merek dagang Google LLC.",
+        "share": "Bagikan",
+        "share_done": "Tautan disalin",
     },
 
     "home": {

@@ -32,14 +32,16 @@
 <main id="main">
   <div class="wrap">
     <h1>Privacy policy</h1>
-    <p class="stand">Last updated: 27 November 2026 · The German version is authoritative.</p>
+    <p class="stand">Last updated: 30 November 2026 · The German version is authoritative.</p>
     <p class="stand"><a href="/haushaltsbuch/datenschutz/" hreflang="de" lang="de">Deutsch</a> · <strong lang="en">English</strong> · <a href="/haushaltsbuch/privacy/es/" hreflang="es" lang="es">Español</a> · <a href="/haushaltsbuch/privacy/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/haushaltsbuch/privacy/it/" hreflang="it" lang="it">Italiano</a> · <a href="/haushaltsbuch/privacy/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="/haushaltsbuch/privacy/pt/" hreflang="pt" lang="pt">Português</a></p>
 
     <div class="card">
       <h2 style="margin-top:.25rem">Summary</h2>
-      <p><strong>Your finances never leave your device.</strong> Income, fixed costs, expenses,
-        categories and settings are stored only on your phone. There is no account, no sign-in
-        and no server of our own.</p>
+      <p><strong>Your finances never leave your device on their own.</strong> Income, fixed costs, expenses,
+        account balances, categories and settings are stored only on your phone. There is no account, no sign-in
+        and no server of our own. A copy of your figures outside your phone only exists if you create a
+        backup yourself – as a file wherever you put it, or, if you switch it on, automatically in your Google
+        account.</p>
       <p>Three Google services are built in: <strong>ads</strong> (Google AdMob, until you remove
         them), <strong>purchases</strong> (Google Play) and the <strong>request for a
         rating</strong> (Google Play). What each of them receives is described below. The ads
@@ -50,7 +52,8 @@
     <ul>
       <li>your <strong>income and fixed costs</strong> with label, amount and schedule</li>
       <li>your <strong>entries</strong> (expenses and one-off income) with amount, date, the time
-        you entered them or chose and — if given — label, category and note</li>
+        you entered them or chose and — if given — label and category. Notes from older app versions stay with their entry.</li>
+      <li>your <strong>account balances</strong>, if you enter any, with amount and date</li>
       <li>your <strong>settings</strong>: budget start day, carry-overs, language, currency, your list of
         categories</li>
       <li>an <strong>unsaved draft</strong>, so nothing is lost when you switch apps; it is cleared
@@ -69,13 +72,44 @@
     <p>Text recognition (Google ML Kit, provided through Google Play services) runs
       <strong>entirely on the device</strong>. Images are neither stored nor transferred, and recognised text is not transferred. Only the total, shop,
       date and time go into your entry, and only once you save. When you save, the app also remembers on the
-      device a few words from the receipt header (such as the shop's name and address) to recognise it next time.
+      device a few words from the receipt header (such as the shop's name and address) to recognise it next time (they only ever go into your own Android backup, see “Backup”).
       Google Play services may send technical diagnostic data about how text recognition performs
       (such as device model, errors, performance figures) to Google, but no images and no text from
       the receipt.</p>
     <p><strong>None of this is transferred to us.</strong> We run no server and there is no user
       account. Apart from the camera for receipts, the app does not use the microphone, location,
-      contacts, bank accounts or your files, and it sends no crash reports or usage statistics.</p>
+      contacts or bank accounts, and it sends no crash reports or usage statistics. It only touches
+      your files when you pick a receipt photo or save or load a backup yourself – and then only the one file you pick for it.</p>
+
+    <h3>Backup</h3>
+    <p>Under Settings → Backup you can create a backup file with “Save backup”. The app then writes your income, fixed costs, entries and
+      account balances, plus your budget start day and carry-overs, to a file. Language, currency and your list
+      of categories are not included. You choose where the file goes in Android's file picker – for example
+      Downloads or a cloud storage service such as Google Drive.
+      <strong>You create backups yourself; the file is stored only where you save it.</strong> The app does not
+      send it to us or anyone else. If you keep it in a cloud storage service, that provider's terms and privacy
+      rules apply to it. The file is not encrypted: anyone who can open it can read your figures. It stays where
+      it is until you delete it yourself – even if you uninstall the app.</p>
+    <p>With “Load backup” the app reads a backup file you pick. After asking you, it replaces your current
+      income, fixed costs, entries, account balances, budget start day and carry-overs with it.</p>
+    <p><strong>Automatically via Google:</strong> If you switch on “Automatically via Google” in the same menu, the
+      app uses Android's own backup. The switch is off by default. While it is on, Android backs up the app data
+      about once a day to your Google account, in a private area of Google Drive. Each new backup replaces the
+      previous one. If you set up a new phone with the same Google account or reinstall the app, Android restores the data when the app is
+      installed. The backup includes your income, fixed costs, entries, account balances, budget start day and
+      carry-overs, your list of categories, what you have already done in the month-end review, which tips you have
+      already seen, the words the app has remembered from your receipts, and your language, currency and other in-app settings. Ad data,
+      purchase status, drafts and the rating request are not included.</p>
+    <p>The app only allows this backup if Android <strong>encrypts it end to end</strong> – with the PIN, pattern or
+      password of your screen lock (Android 9 and later). If your phone has no screen lock, nothing goes to your
+      Google account. Backup must also be switched on in the Android settings. <strong>We receive none of
+      it.</strong> The backup is provided by Google; Google's terms and
+      <a href="https://policies.google.com/privacy" rel="nofollow noopener">Privacy Policy</a> apply. You can switch
+      it off at any time in the same menu. You manage a backup that is already stored in your Google account at
+      <a href="https://myaccount.google.com/dashboard/android" rel="nofollow noopener">myaccount.google.com/dashboard/android</a>. Google only deletes everything together there – the backup of
+      your whole phone, not just this app's.</p>
+    <p>If you set up a new phone directly from your old one using Android's transfer feature (by cable or
+      wirelessly, Android 9 and later), the app's data comes along – even if the switch is off, and without going through a cloud.</p>
 
     <h2>Advertising</h2>
     <p>From the fifth day after installation at the earliest, the app shows a banner at the top of its start
@@ -122,7 +156,7 @@
 
     <h2>Legal bases</h2>
     <ul>
-      <li><strong>App features:</strong> Art. 6(1)(b) GDPR. This data never leaves your device.</li>
+      <li><strong>App features:</strong> Art. 6(1)(b) GDPR. This data stays on your device unless you create a backup yourself.</li>
       <li><strong>Advertising:</strong> your consent, Art. 6(1)(a) GDPR and § 25(1) TDDDG; where no
         consent is required, non-personalised ads rely on our legitimate interest in funding the
         free app (Art. 6(1)(f) GDPR).</li>
@@ -131,22 +165,29 @@
     </ul>
 
     <h2>Transfers outside the EU</h2>
-    <p>Google may process data from ads, purchases and ratings outside the EU, in particular in the
+    <p>Google may process data from ads, purchases and ratings and – if you switch it on – the encrypted
+      Android backup outside the EU, in particular in the
       USA. Google LLC is certified under the EU-US Data Privacy Framework and additionally uses the
       EU Standard Contractual Clauses.</p>
 
     <h2>Retention and backup</h2>
     <p>Data on the device remains until you delete it in the app, uninstall the app or clear its
-      storage. The app does <strong>not</strong> take part in Android's automatic backup to your
-      Google account, so your finances do not end up in a cloud this way either — but they are gone
-      after uninstalling or switching devices. Google keeps ad, purchase and rating data according
+      storage. The app <strong>only takes part in Android's automatic backup to your Google account if you
+      switch it on</strong> (Settings → Backup → “Automatically via Google”), so your finances do not end up in
+      a cloud on their own. They are gone after uninstalling or switching devices unless you created a backup
+      first or move directly from phone to phone. A backup file stays where you saved it until you delete it
+      yourself; with the automatic backup in your Google account, each new backup replaces the previous one.
+      Google keeps ad, purchase and rating data according
       to its own retention periods.</p>
 
     <h2>Your rights</h2>
     <p>Under the GDPR you have the right of access (Art. 15), rectification (Art. 16), erasure
       (Art. 17), restriction (Art. 18), data portability (Art. 20), objection (Art. 21) and to
       withdraw consent at any time (Art. 7(3)). Since we hold no data about you, you exercise most
-      of these directly on your device. You may lodge a complaint with a supervisory authority, for
+      of these directly on your device. Backup files you saved are yours to delete wherever you stored
+      them. You switch off the automatic backup via Google under Settings → Backup; a backup already stored
+      there can be deleted in your Google account (see “Backup” above) – but only together with the rest of your
+      phone's backup. You may lodge a complaint with a supervisory authority, for
       example the <a href="https://www.lfd.niedersachsen.de/" rel="nofollow noopener">Data Protection
       Commissioner of Lower Saxony</a>.</p>
 

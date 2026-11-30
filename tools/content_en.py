@@ -31,6 +31,8 @@ C = {
         "app_more": "Simple Household Budget – the app at a glance",
         "footer_tag": "A household budget for Android, radically simple.",
         "trademark": "Google Play and Android are trademarks of Google LLC.",
+        "share": "Share",
+        "share_done": "Link copied",
     },
 
     "home": {

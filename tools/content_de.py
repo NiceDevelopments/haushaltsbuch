@@ -38,6 +38,8 @@ C = {
         "app_more": "Einfaches Haushaltsbuch – die App im Überblick",
         "footer_tag": "Haushaltsbuch für Android, radikal einfach.",
         "trademark": "Google Play und Android sind Marken von Google LLC.",
+        "share": "Teilen",
+        "share_done": "Link kopiert",
     },
 
     # ------------------------------------------------------------ Startseite

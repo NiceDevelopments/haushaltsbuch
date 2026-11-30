@@ -366,3 +366,17 @@ footer.site .fine { font-size: .8rem; margin-top: .4rem; }
 .download__meta { font-size: .88rem; color: var(--muted); }
 .print-pages { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; }
 .print-pages img { width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 6px; background: #fff; }
+
+/* Kachelbilder links in Anleitungs-Kacheln (29.11.2026) */
+.tiles a:has(.tile-img) { display: grid; grid-template-columns: 5.5rem 1fr; gap: .95rem; align-items: center; padding: .7rem 1.15rem .7rem .7rem; }
+.tile-img { width: 5.5rem; height: 5.5rem; object-fit: cover; border-radius: 10px; display: block; }
+@media (max-width: 30rem) { .tiles a:has(.tile-img) { grid-template-columns: 4.5rem 1fr; } .tile-img { width: 4.5rem; height: 4.5rem; } }
+
+/* Teilen-Knopf (29.11.2026): dezent, gleiche Pillenform wie .btn, aber nur umrandet */
+footer.site .share { padding-bottom: 1rem; }
+.share[hidden] { display: none; }
+.share-btn { font: inherit; font-weight: 600; font-size: .95rem; color: var(--ink); background: transparent; cursor: pointer;
+  border: 1.5px solid var(--muted); border-radius: 999px; padding: .55rem 1.3rem; }
+.share-btn:hover { border-color: var(--ink); }
+.share-btn:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+.share-msg { margin-left: .6rem; color: var(--muted); font-size: .92rem; }
