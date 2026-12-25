@@ -252,7 +252,7 @@ C = {
                     {"calc": [["Kommt aufs Konto", "2.100,00 €"], ["− feste Kosten", "1.150,00 €"], ["− Sparen", "100,00 €"],
                               ["= frei für den Monat", "850,00 €"], ["÷ 30 Tage", ""], ["**Tagesbudget**", "28,33 €"]],
                      "caption": "Beispiel mit erfundenen Zahlen"},
-                    "Diese 850 € sind dein Geld für alles Veränderliche: Lebensmittel, Drogerie, Essen gehen, Kleidung, Geschenke, kleine Reparaturen.",
+                    "Diese 850 € sind dein Geld für alles Veränderliche: [Lebensmittel](/anleitungen/wie-viel-geld-fuer-lebensmittel/), Drogerie, Essen gehen, Kleidung, Geschenke, kleine Reparaturen.",
                 ]],
                 ["mittendrin", "Mitten im Monat: Rest durch verbleibende Tage", [
                     "Am Monatsanfang ist die Rechnung leicht. Spannender ist die Frage am 18.: Reicht es noch? Dann rechnest du mit dem, was **noch** da ist, und den Tagen, die **noch** kommen – heute mitgezählt.",

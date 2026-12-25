@@ -218,7 +218,7 @@ def footer(code: str) -> str:
 def play_badge(code: str) -> str:
     u = C[code]["ui"]
     if PLAY_LIVE:
-        url = f"https://play.google.com/store/apps/details?id={PLAY_ID}&hl={PLAY_HL[code]}"
+        url = f"https://play.google.com/store/apps/details?id={PLAY_ID}&hl={PLAY_HL[code]}&referrer=utm_source%3Dwebsite%26utm_campaign%3D{code}"
         return f'<a class="btn" href="{e(url)}">{e(u["play_cta"])}</a>'
     return f'<p class="soon"><span class="dot" aria-hidden="true"></span>{e(u["play_soon"])}</p>'
 
@@ -411,7 +411,7 @@ def block(code: str, b) -> str:
 def rechner(code: str, t: dict) -> str:
     """Tagesbudget-Rechner (seit 25.11.2026): rechnet nur im Browser (js/rechner.js), speichert nichts.
     Ohne JavaScript bleibt er verborgen; die Rechenbeispiele der Anleitung stehen weiter als Text da."""
-    play = f"https://play.google.com/store/apps/details?id={PLAY_ID}&hl={PLAY_HL[code]}"
+    play = f"https://play.google.com/store/apps/details?id={PLAY_ID}&hl={PLAY_HL[code]}&referrer=utm_source%3Dwebsite%26utm_campaign%3D{code}"
     cfg = json.dumps({k: t[k] for k in ("locale", "cur", "until", "over_days", "ok", "fast", "over", "fixed_over", "empty", "bar_hint")}, ensure_ascii=False)
 
     def field(fid: str, label: str, hint: str = "", kind: str = "money") -> str:

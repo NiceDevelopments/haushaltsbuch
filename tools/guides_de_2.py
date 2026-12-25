@@ -26,7 +26,7 @@ GUIDES = [
         "teaser": "Netto aufteilen in Bedarf, Wünsche und Sparen – und was tun, wenn 50 % nicht reichen.",
         "answer": "**Die 50/30/20-Regel teilt dein Netto-Einkommen in drei Töpfe: 50 % für das, was du brauchst, 30 % für das, was du willst, 20 % zum Sparen.** Bei 2.400 € netto sind das 1.200 €, 720 € und 480 €. Liegen deine festen Kosten schon über der Hälfte, ist die Regel kein Maßstab, sondern ein Richtwert – dann rechnest du mit 60/30/10 oder 70/20/10.",
         "updated": U, "updated_label": UL,
-        "related": ["daily", "fixed", "savehowmuch"],
+        "related": ["groceries", "daily", "fixed", "savehowmuch"],
         "sections": [
             ["rechnung", "So rechnest du die 50/30/20-Regel", [
                 "Ausgangspunkt ist, was netto auf dem Konto ankommt – nicht das Brutto. Dann teilst du:",
@@ -179,7 +179,7 @@ GUIDES = [
         "teaser": "Monatsgeld in Umschläge verteilen – und was davon ohne Bargeld übrig bleibt.",
         "answer": "**Bei der Umschlagmethode verteilst du dein frei verfügbares Geld am Monatsanfang auf Umschläge – einen pro Ausgabenbereich.** Ist ein Umschlag leer, ist für diesen Bereich Schluss bis zum nächsten Monat. Ohne Bargeld geht das mit Unterkonten oder in vereinfachter Form: ein einziger digitaler „Umschlag“, der zeigt, was diesen Monat noch da ist.",
         "updated": U, "updated_label": UL,
-        "related": ["daily", "categories", "nospend"],
+        "related": ["groceries", "daily", "categories", "nospend"],
         "sections": [
             ["prinzip", "Das Prinzip in drei Schritten", [
                 {"steps": [
@@ -490,7 +490,7 @@ GUIDES = [
         "teaser": "Eine schlanke Kategorienliste mit Beispielen – und wann man ganz ohne auskommt.",
         "answer": "**Für die Alltagsausgaben reichen meist acht bis zwölf Kategorien** – etwa Lebensmittel, Essen gehen, Mobilität, Kleidung, Gesundheit, Pflege, Freizeit und Geschenke. Fixkosten wie Miete und Versicherungen bekommen keine eigene Alltagskategorie, sie werden vorher abgezogen. Wer gerade erst anfängt, kann Kategorien auch ganz weglassen.",
         "updated": U, "updated_label": UL,
-        "related": ["simple", "fixed", "envelope"],
+        "related": ["groceries", "simple", "fixed", "envelope"],
         "sections": [
             ["liste", "Eine schlanke Kategorienliste", [
                 {"table": [
@@ -731,7 +731,7 @@ GUIDES = [
         "teaser": "Die Drittel-Regel, ihre Grenzen und eine Rechnung mit deinen eigenen Zahlen.",
         "answer": "**Die bekannteste Faustregel lautet: höchstens ein Drittel des Netto-Einkommens fürs Wohnen, gerechnet mit der Warmmiete.** Bei 2.700 € netto wären das 900 €. Aussagekräftiger ist die Gegenprobe: Zieh Warmmiete und alle anderen Fixkosten vom Netto ab und prüf, ob der Rest für den Alltag und eine Sparrate reicht.",
         "updated": U, "updated_label": UL,
-        "related": ["fixed", "rule503020", "daily"],
+        "related": ["groceries", "fixed", "rule503020", "daily"],
         "sections": [
             ["faustregel", "Die Drittel-Regel", [
                 {"calc": [["Netto-Einkommen", "2.700,00 €"], ["÷ 3", ""], ["**Warmmiete höchstens**", "900,00 €"]],
