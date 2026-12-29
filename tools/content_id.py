@@ -57,7 +57,7 @@ C = {
         "shots": [
             ["id-home.webp", "Layar utama: “Tersedia Rp6.113.200” dengan huruf besar dan sebuah batang; di bawahnya nominal Rp15.000 sudah diketik, kolom Kategori dan Keterangan, tombol angka, dan tombol hijau Simpan."],
             ["id-history.webp", "Riwayat dalam mode gelap: pengeluaran per hari dengan keterangan, kategori, dan nominal."],
-            ["id-summary.webp", "Analisis: Terpakai Rp1.896.800, Sisa Rp6.098.200, Per hari rata-rata Rp158.067, grafik per hari, dan rincian pemasukan, biaya tetap, dan untuk dibelanjakan."],
+            ["id-summary.webp", "Analisis: Terpakai Rp1.881.800, Sisa Rp6.113.200, Sisa per hari Rp321.747. Di bawahnya, “Uangnya ke mana” dengan total per kategori, misalnya Belanja dapur Rp680.500 dan Pesanan online Rp445.000."],
         ],
         "features": [
             {"kicker": "Catat", "h2": "Satu pengeluaran, dua ketukan",
@@ -68,9 +68,9 @@ C = {
              "body": ["Sewa, listrik, asuransi, langganan: saat pengaturan awal aplikasi menanyakan satu per satu – kosongkan saja kalau tidak punya. Biaya tahunan, misalnya asuransi atau pajak kendaraan, diberi tanggal jatuh tempo.",
                       "Setelah itu aplikasi sendiri yang memotong biaya tetapmu setiap bulan. Angka besar di layar utama adalah sisa uangmu yang sebenarnya. Biaya yang datang hanya tiap beberapa bulan, misalnya “setiap 3 bulan”, juga dihitung dengan benar."],
              "shot": "meter"},
-            {"kicker": "Analisis", "h2": "Satu bulan dalam tiga angka",
-             "body": ["Terpakai, sisa, rata-rata per hari. Ditambah grafik per hari dan rincian bulanmu: pemasukan, biaya tetap, untuk dibelanjakan.",
-                      "Tanpa dasbor, tanpa dua belas grafik. Kalau mau, sisa uang bisa dibawa ke bulan berikutnya – di akhir bulan kedua, aplikasi menanyakannya satu kali."],
+            {"kicker": "Analisis", "h2": "Lihat ke mana uangmu pergi",
+             "body": ["Tiga angka untuk bulan berjalan: terpakai, sisa, dan berapa yang masih bisa kamu belanjakan per hari sampai akhir bulan. Kalau kamu memakai kategori, di bawahnya terlihat ke mana uangnya: setiap kategori dengan jumlahnya, dari yang terbesar.",
+                      "Ada juga grafik per hari: ketuk satu hari untuk melihat totalnya. Kalau mau, sisa uang bisa dibawa ke bulan berikutnya – di akhir bulan kedua, aplikasi menanyakannya satu kali."],
              "shot": "id-summary.webp"},
         ],
         "simple": {

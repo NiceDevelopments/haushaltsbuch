@@ -60,7 +60,7 @@ C = {
             ["de-start.webp", "Startbildschirm des Einfachen Haushaltsbuchs: oben groß „Verfügbar 1.222,65 €“ mit Balken, darunter der eingetippte Betrag 4,20 €, Felder für Kategorie und Bezeichnung, Ziffernfeld und der grüne Knopf Speichern."],
             ["de-kassenzettel.webp", "Die Kamera liest einen Kassenzettel; die Summenzeile „SUMME EUR 22,42“ ist grün markiert."],
             ["de-verlauf.webp", "Verlauf im dunklen Modus: Ausgaben nach Tagen mit Bezeichnung, Kategorie und Betrag."],
-            ["de-auswertung.webp", "Auswertung: Ausgegeben 380,55 €, Übrig 1.218,45 €, Pro Tag 31,71 € im Schnitt, darunter ein Tagesdiagramm und die Zusammensetzung aus Einnahmen und Fixkosten."],
+            ["de-auswertung.webp", "Auswertung: Ausgegeben 376,35 €, Übrig 1.222,65 €, Noch pro Tag 64,35 €. Darunter „Wofür“ mit der Summe je Kategorie, zum Beispiel Lebensmittel 136,10 € und Bestellungen 89,00 €."],
         ],
         "features": [
             {"kicker": "Erfassen", "h2": "Eine Ausgabe in zwei Klicks",
@@ -75,9 +75,9 @@ C = {
              "body": ["Miete, Strom, Versicherungen, Abos: Bei der Einrichtung fragt die App Posten für Posten nach dem Betrag – was du nicht hast, lässt du leer. Jährliche Kosten wie die Haftpflichtversicherung bekommen ein Fälligkeitsdatum.",
                       "Danach zieht die App die Fixkosten jeden Monat selbst ab. Die große Zahl auf dem Startbildschirm ist das, was dir wirklich bleibt. Auch was nur alle paar Monate kommt, zum Beispiel „alle 3 Monate“, rechnet die App richtig ein."],
              "shot": "meter"},
-            {"kicker": "Auswertung", "h2": "Der ganze Monat in drei Zahlen",
-             "body": ["Ausgegeben, übrig, pro Tag im Schnitt. Dazu ein Diagramm nach Tagen und darunter, wie sich dein Monat zusammensetzt: Einnahmen, Fixkosten, zum Ausgeben.",
-                      "Keine Dashboards, keine zwölf Diagramme. Was übrig bleibt, kann auf Wunsch in den nächsten Monat wandern – am Ende deines zweiten Monats fragt dich die App einmal, ob du das möchtest."],
+            {"kicker": "Auswertung", "h2": "Sieh, wofür dein Geld weggeht",
+             "body": ["Drei Zahlen zum laufenden Monat: ausgegeben, übrig und wie viel du bis zum Monatsende noch pro Tag ausgeben kannst. Gibst du Kategorien an, steht darunter, wofür das Geld weg ist: jede Kategorie mit ihrem Betrag, die größte zuerst.",
+                      "Dazu ein Diagramm nach Tagen: Tipp auf einen Tag, und du siehst seine Summe. Was übrig bleibt, kann auf Wunsch in den nächsten Monat wandern – am Ende deines zweiten Monats fragt dich die App einmal, ob du das möchtest."],
              "shot": "de-auswertung.webp"},
         ],
         "simple": {
@@ -239,8 +239,8 @@ C = {
             "h1": "Wie viel darf ich pro Tag ausgeben?",
             "teaser": "Tagesbudget in drei Schritten – am Monatsanfang und mittendrin.",
             "answer": "Er nimmt, was im Monat aufs Konto kommt. Davon zieht er ab, was jeden Monat fest abgeht: Miete, Strom, Versicherungen und so weiter. Den Rest teilt er durch die Tage im Monat. Ein Beispiel: 2.100 € kommen rein, 1.250 € gehen fest ab. Dann bleiben 850 €, bei 30 Tagen gut 28 € pro Tag. Ist der Monat schon halb vorbei, teilt er nur das, was noch da ist, durch die Tage, die noch kommen.",
-            "updated": "2026-11-16",
-            "updated_label": "November 2026",
+            "updated": "2026-12-27",
+            "updated_label": "Dezember 2026",
             "sections": [
                 ["schritte", "Das Tagesbudget in drei Schritten", [
                     {"steps": [
@@ -291,7 +291,7 @@ C = {
                 "h2": "Das Einfache Haushaltsbuch rechnet mit",
                 "body": [
                     "Du trägst Einkommen und Fixkosten einmal ein. Danach zeigt der Startbildschirm groß, was in diesem Monat noch **verfügbar** ist – jede gespeicherte Ausgabe zieht die App sofort ab.",
-                    "Der **Balken** darunter ist genau die Tempo-Probe: Die Füllung zeigt, wie viel ausgegeben ist, ein Strich, wie weit der Monat ist. Läuft die Füllung über den Strich hinaus, färbt sie sich als Vorwarnung um. In der Auswertung steht zusätzlich, wie viel du bisher **pro Tag im Schnitt** ausgegeben hast.",
+                    "Der **Balken** darunter ist genau die Tempo-Probe: Die Füllung zeigt, wie viel ausgegeben ist, ein Strich, wie weit der Monat ist. Läuft die Füllung über den Strich hinaus, färbt sie sich als Vorwarnung um. Das Tagesbudget rechnet dir die Auswertung aus: Unter **Noch pro Tag** steht, was du bis zum Monatsende täglich ausgeben kannst, heute mitgezählt, solange noch etwas übrig ist. Daneben siehst du, wie viel es bisher im Schnitt war.",
                 ],
                 "shot": "de-start.webp",
                 "alt": "Startbildschirm: Verfügbar 1.222,65 € mit Balken und Zeitstrich.",
@@ -367,8 +367,8 @@ C = {
                     "Die Einrichtung des Einfachen Haushaltsbuchs geht diese Liste mit dir durch: Posten für Posten – Miete, Heizkosten, Strom, Nebenkosten, Internet und so weiter – tippst du den Betrag ein oder lässt das Feld leer, wenn du den Posten nicht hast. Über das Plus kommen weitere dazu, mit Vorschlägen wie Streaming, Fitnessstudio oder Kfz-Versicherung.",
                     "Jährliche Posten bekommen ein Fälligkeitsdatum. Danach zieht die App die Fixkosten jeden Monat selbst ab, und der Startbildschirm zeigt nur noch, was dir wirklich bleibt.",
                 ],
-                "shot": "de-auswertung.webp",
-                "alt": "Auswertung mit der Zusammensetzung: Einnahmen 2.600,00 €, Fixkosten −1.001,00 €, zum Ausgeben 1.599,00 €.",
+                "shot": "de-fixkosten.webp",
+                "alt": "Seite Einnahmen und Fixkosten: Gehalt 2.600,00 €, darunter Miete 780,00 €, Strom 62,00 € und weitere Posten, zusammen 1.001,00 € im Monat.",
             },
             "faq": [
                 ["Ist die Sparrate Fixkosten?",
@@ -592,7 +592,7 @@ C = {
                     "Rot zeigt die App nur bei echter Überziehung, also wenn du mehr ausgegeben hast, als der Monat hergibt. Läufst du dem Monat nur voraus, färbt sich der Balken jenseits des Zeitstrichs als Vorwarnung um.",
                 ],
                 "shot": "de-auswertung.webp",
-                "alt": "Auswertung mit Ausgegeben, Übrig und Pro Tag.",
+                "alt": "Auswertung mit Ausgegeben, Übrig und Noch pro Tag.",
             },
             "faq": [
                 ["Ist es schlimm, wenn ich einen Monat überziehe?",
@@ -618,7 +618,7 @@ C = {
                         "**Sofort eintragen, nicht abends.** An der Kasse dauert es Sekunden. Abends hast du die Hälfte vergessen, am Sonntag alles.",
                         "**Fixkosten einmal erfassen, nicht jeden Monat.** Miete und Versicherungen ändern sich selten. Einmal sauber notiert, rechnen sie sich selbst ab.",
                         "**Vergessenes nachtragen statt aufgeben.** Ein fehlender Eintrag ist kein Grund, das ganze Haushaltsbuch abzuschreiben. Trag ihn mit Datum nach, wenn er dir einfällt.",
-                        "**Eine Zahl beobachten.** Was nach Fixkosten und Ausgaben übrig ist – mehr brauchst du im Alltag nicht. Auswertungen sind etwas für das Monatsende.",
+                        "**Eine Zahl beobachten.** Was nach Fixkosten und Ausgaben übrig ist – mehr brauchst du im Alltag nicht. Wofür das Geld weg ist, schaust du einmal im Monat nach.",
                         "**Kassenzettel nutzen.** Wer lieber nicht tippt, hebt die Bons auf oder fotografiert sie und trägt die Summe ein.",
                         "**Einmal im Monat zurückschauen.** Fünf Minuten: Was war ungewöhnlich? Wo ging mehr hin als gedacht? Daraus entsteht der eigentliche Nutzen.",
                     ]},

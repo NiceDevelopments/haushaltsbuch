@@ -52,7 +52,7 @@ C = {
             ["en-home.webp", "Home screen of Simple Household Budget: “Available €1,222.65” in large type with a bar, below it the amount €4.20 typed in, fields for category and description, a number pad and the green Save button."],
             ["en-receipt.webp", "The camera reads a receipt; the total line “TOTAL EUR 22.42” is highlighted in green."],
             ["en-history.webp", "History in dark mode: expenses by day with description, category and amount."],
-            ["en-summary.webp", "Analysis: Spent €380.55, Left €1,218.45, Per day €31.71 on average, a daily chart and the breakdown into income and fixed costs."],
+            ["en-summary.webp", "Analysis: Spent €376.35, Left €1,222.65, Left per day €64.35. Below, “Where it went” shows the total per category, for example Groceries €136.10 and Online orders €89.00."],
         ],
         "features": [
             {"kicker": "Record", "h2": "An expense in two taps",
@@ -67,9 +67,9 @@ C = {
              "body": ["Rent, electricity, insurance, subscriptions: during setup the app asks for one item at a time – leave it empty if you don't have it. Yearly costs such as liability insurance get a due date.",
                       "From then on the app deducts your fixed costs every month by itself. The large number on the home screen is what you really have left. Bills that only come every few months – say “every 3 months” – are taken into account too."],
              "shot": "meter"},
-            {"kicker": "Analysis", "h2": "The whole month in three numbers",
-             "body": ["Spent, left, average per day. Plus a chart by day and the breakdown of your month: income, fixed costs, to spend.",
-                      "No dashboards, no twelve charts. What's left can roll into the next month if you want – at the end of your second month, the app asks you once."],
+            {"kicker": "Analysis", "h2": "See where your money goes",
+             "body": ["Three numbers for the current month: spent, left, and how much you can still spend per day until the month ends. If you use categories, you'll see below where the money went: every category with its amount, the biggest first.",
+                      "There's also a chart by day: tap a day to see its total. What's left can roll into the next month if you want – at the end of your second month, the app asks you once."],
              "shot": "en-summary.webp"},
         ],
         "simple": {
@@ -230,8 +230,8 @@ C = {
             "h1": "How much can I spend per day?",
             "teaser": "Your daily budget in three steps – at the start of the month and halfway through.",
             "answer": "It takes what arrives in your account each month. It subtracts what goes out every month for sure: rent, electricity, insurance and so on. Then it divides the rest by the days in the month. An example: €2,100 comes in, €1,250 goes out for sure. That leaves €850, a little over €28 a day in a 30-day month. If the month is already under way, it divides only what's still there by the days still to come.",
-            "updated": "2026-11-16",
-            "updated_label": "November 2026",
+            "updated": "2026-12-27",
+            "updated_label": "December 2026",
             "sections": [
                 ["steps", "Your daily budget in three steps", [
                     {"steps": [
@@ -282,7 +282,7 @@ C = {
                 "h2": "Simple Household Budget does the maths",
                 "body": [
                     "You enter income and fixed costs once. From then on the home screen shows in large type what is still **available** this month – every saved expense is taken off right away.",
-                    "The **bar** below it is exactly the pace check: the fill shows how much is spent, a mark shows how far along the month is. If the fill runs past the mark, it changes colour as an early warning. The analysis screen also shows how much you have spent **per day on average** so far.",
+                    "The **bar** below it is exactly the pace check: the fill shows how much is spent, a mark shows how far along the month is. If the fill runs past the mark, it changes colour as an early warning. The analysis works out the daily budget for you: **Left per day** is what you can spend each day until the month ends, today included, as long as there's money left. Next to it you see your average so far.",
                 ],
                 "shot": "en-home.webp",
                 "alt": "Home screen: Available €1,222.65 with a bar and a time mark.",
@@ -357,8 +357,8 @@ C = {
                     "Setup in Simple Household Budget walks you through a list like this: item by item – rent, heating, electricity, service charges, internet and so on – you type the amount or leave it empty if it doesn't apply. The plus button adds more, with suggestions such as streaming, gym or car insurance.",
                     "Yearly items get a due date. From then on the app deducts your fixed costs every month by itself, and the home screen only shows what you really have left.",
                 ],
-                "shot": "en-summary.webp",
-                "alt": "Analysis with the breakdown: income €2,600.00, fixed costs −€1,001.00, to spend €1,599.00.",
+                "shot": "en-fixed.webp",
+                "alt": "Income and fixed costs page: salary €2,600.00, below it rent €780.00, electricity €62.00 and more items, €1,001.00 a month in total.",
             },
             "faq": [
                 ["Are savings a fixed expense?",
@@ -582,7 +582,7 @@ C = {
                     "The app shows red only for a real overspend, when you've spent more than the month allows. If you're just ahead of the month, the bar beyond the time mark changes colour as an early warning.",
                 ],
                 "shot": "en-summary.webp",
-                "alt": "Analysis with Spent, Left and Per day.",
+                "alt": "Analysis with Spent, Left and Left per day.",
             },
             "faq": [
                 ["Is it bad to overspend in one month?",
@@ -608,7 +608,7 @@ C = {
                         "**Enter it right away, not in the evening.** At the till it takes seconds. By evening you've forgotten half, by Sunday everything.",
                         "**Enter fixed costs once, not every month.** Rent and insurance rarely change. Noted properly once, they deduct themselves.",
                         "**Add forgotten ones later instead of giving up.** One missing entry is no reason to abandon the whole budget. Add it with its date when you remember.",
-                        "**Watch one number.** What's left after fixed costs and spending – that's all you need day to day. Analysis is for the end of the month.",
+                        "**Watch one number.** What's left after fixed costs and spending – that's all you need day to day. Where the money went is something to check once a month.",
                         "**Use your receipts.** If you'd rather not type, keep receipts or photograph them and enter the total.",
                         "**Look back once a month.** Five minutes: what was unusual? Where did more go than you thought? That's where the real value comes from.",
                     ]},

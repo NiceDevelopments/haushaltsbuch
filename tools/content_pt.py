@@ -55,7 +55,7 @@ C = {
             ["pt-home.webp", "Tela inicial: “Disponível R$ 1.222,65” em letras grandes com uma barra; abaixo, o valor R$ 4,20 já digitado, os campos Categoria e Descrição, o teclado numérico e o botão verde Salvar."],
             ["pt-receipt.webp", "A câmera lê um recibo; a linha do total, “TOTAL R$ 22,42”, aparece destacada em verde."],
             ["pt-history.webp", "Histórico no modo escuro: os gastos por dia, com descrição, categoria e valor."],
-            ["pt-summary.webp", "Análise: Gasto R$ 380,55, Restante R$ 1.218,45, Por dia R$ 31,71 em média, um gráfico por dia e a composição em renda, custos fixos e para gastar."],
+            ["pt-summary.webp", "Análise: Gasto R$ 376,35, Restante R$ 1.222,65, Resta por dia R$ 64,35. Abaixo, “Para onde foi” com o total por categoria, por exemplo Mercado R$ 136,10 e Pedidos R$ 89,00."],
         ],
         "features": [
             {"kicker": "Anotar", "h2": "Um gasto em dois toques",
@@ -70,9 +70,9 @@ C = {
              "body": ["Aluguel, luz, seguro, assinaturas: na configuração o app pergunta um item de cada vez – se você não tem, deixa em branco. Custos anuais, como o IPVA ou um seguro, ganham uma data de vencimento.",
                       "Daí em diante o app desconta sozinho seus custos fixos todo mês. O número grande da tela inicial é o que realmente sobra. Contas que vêm só de tempos em tempos, por exemplo “a cada 3 meses”, também entram certinho no cálculo."],
              "shot": "meter"},
-            {"kicker": "Análise", "h2": "O mês inteiro em três números",
-             "body": ["Gasto, restante e média por dia. Além disso, um gráfico por dia e a composição do seu mês: renda, custos fixos, para gastar.",
-                      "Sem painéis, sem doze gráficos. Se quiser, o que sobra passa para o mês seguinte: no fim do seu segundo mês, o app pergunta uma vez."],
+            {"kicker": "Análise", "h2": "Veja para onde vai o seu dinheiro",
+             "body": ["Três números do mês atual: gasto, restante e quanto ainda dá para gastar por dia até o fim do mês. Se você usa categorias, logo abaixo vê para onde foi o dinheiro: cada categoria com o seu valor, a maior primeiro.",
+                      "Há também um gráfico por dia: toque em um dia para ver o total. Se quiser, o que sobra passa para o mês seguinte: no fim do seu segundo mês, o app pergunta uma vez."],
              "shot": "pt-summary.webp"},
         ],
         "simple": {

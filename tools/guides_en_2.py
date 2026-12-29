@@ -9,7 +9,7 @@ budget for couples (different incomes), how to budget irregular income, how much
 each month.
 
 Written for an international audience: no country-specific law unless it is marked as such.
-Amounts in euros, made up. The app has NO per-category analysis, NO per-category envelopes,
+Amounts in euros, made up. Since 0.52 the analysis shows monthly totals per category ("Where it went"). The app has NO per-category envelopes or limits, NO weekly totals,
 NO sync, and does NOT store receipt images.
 """
 
@@ -103,7 +103,7 @@ GUIDES = [
         "h1": "How much should I spend on groceries a month?",
         "teaser": "Averages for 1 to 4 people – and your own number in four weeks.",
         "answer": "**In Germany, households spend on average per month: 1 person €270, 2 people €505, 3 people €653, 4 people €759** – food, drinks and tobacco together, according to the Federal Statistical Office (2024). Per person it gets cheaper with every extra member: €270 alone, about €190 each in a four-person household. Whether that fits you, four weeks of writing it down will show.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "December 2026",
         "related": ["daily", "categories", "envelope"],
         "sections": [
             ["averages", "Groceries per month: the average for 1 to 4 people", [
@@ -147,8 +147,8 @@ GUIDES = [
         "app": {
             "h2": "With Simple Household Budget",
             "body": [
-                "For the four measuring weeks the amount and the category **Groceries** are enough. Type a description such as “weekly shop” and the app suggests the category itself. Hold receipts up to the camera instead of typing them in.",
-                "How much you spend per day overall is in the analysis under **Per day** (on average, across all spending). The app doesn't total spending per category or week – for the four measuring weeks, add up your grocery entries in the history yourself.",
+                "To measure, the amount and the category **Groceries** are enough. Type a description such as “weekly shop” and the app suggests the category itself. Hold receipts up to the camera instead of typing them in.",
+                "How much you spent on groceries in a month is in the analysis under **Where it went**: every category with its amount. So the easiest way is to measure a full month instead of four weeks – then the app does the adding up. It doesn't show totals per week.",
             ],
             "shot": "en-receipt.webp",
             "alt": "Simple Household Budget: the camera reads a receipt, the total line is highlighted.",
@@ -244,7 +244,7 @@ GUIDES = [
         "h1": "Kakeibo: the Japanese household budget in four questions",
         "teaser": "Four questions, four categories and a month-end review.",
         "answer": "**Kakeibo is a Japanese household budget built on four questions: How much money do I have? How much do I want to save? How much am I spending? How can I improve?** Spending goes into four categories – needs, wants, culture, unexpected. The heart of it is the honest review at month end, not the table.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "December 2026",
         "related": ["simple", "categories", "habit"],
         "sections": [
             ["origin", "Where kakeibo comes from", [
@@ -283,8 +283,8 @@ GUIDES = [
         "app": {
             "h2": "Kakeibo with Simple Household Budget",
             "body": [
-                "Setup answers questions 1 and 2: enter income and fixed costs, and add your savings as a fixed item. Question 3 is every expense you save. You can create the four kakeibo categories as your own categories if the defaults are too detailed. The app doesn't total spending per category – add up the four kakeibo totals in the history at month end.",
-                "For question 4 the analysis shows the month in three numbers: spent, left, per day on average. The review itself is best still written by hand.",
+                "Setup answers questions 1 and 2: enter income and fixed costs, and add your savings as a fixed item. Question 3 is every expense you save. You can create the four kakeibo categories as your own categories if the defaults are too detailed. You'll find their totals in the analysis under **Where it went** – nothing to add up at month end.",
+                "For question 4, use the arrow in the analysis to go back to the previous month and compare what has changed. The review itself is best still written by hand.",
             ],
         },
         "faq": [
@@ -304,8 +304,8 @@ GUIDES = [
         "desc": "How big should your emergency fund be? The common rule is three to six months of expenses – worked out from your fixed costs, with a plan and where to keep it.",
         "h1": "Emergency fund: how much, how to build it, where to keep it",
         "teaser": "Work out the size from your own spending and build it step by step.",
-        "answer": "**A common rule of thumb: three to six months of essential expenses.** Add up your fixed costs plus the bare essentials for daily life – with €1,150 fixed costs and €450 essentials that's €1,600 a month, so €4,800 to €9,600. Keep the money separate from your everyday account but available at any time, for example in an savings account you can withdraw from at any time.",
-        "updated": U, "updated_label": UL,
+        "answer": "**A common rule of thumb: three to six months of essential expenses.** Add up your fixed costs plus the bare essentials for daily life – with €1,150 fixed costs and €450 essentials that's €1,600 a month, so €4,800 to €9,600. Keep the money separate from your everyday account but available at any time, for example in an instant-access savings account.",
+        "updated": "2026-12-27", "updated_label": "December 2026",
         "related": ["fixed", "yearly", "lowincome"],
         "sections": [
             ["what-for", "What the emergency fund is for", [
@@ -344,11 +344,11 @@ GUIDES = [
         "app": {
             "h2": "Read your monthly need from Simple Household Budget",
             "body": [
-                "The analysis shows under **Breakdown** how much income and fixed costs are. Fixed costs are the biggest part of your monthly need – leave out any savings item, it isn't a need. For the essentials, take the **Per day** figure from the analysis × 30 as an upper limit and trim it to what you'd really need.",
+                "The analysis shows under **Breakdown** how much income and fixed costs are. Fixed costs are the biggest part of your monthly need – leave out any savings item, it isn't a need. For everyday spending, go back to the last full month: **Spent** is your upper limit, and **Where it went** shows what you could do without in an emergency.",
                 "Add your monthly emergency-fund saving as a fixed item; if you add it later, you choose whether it counts **This month already** or **From next month**.",
             ],
             "shot": "en-summary.webp",
-            "alt": "Simple Household Budget: analysis with spent, left, per day and the breakdown into income and fixed costs.",
+            "alt": "Simple Household Budget: analysis with spent, left, left per day and spending by category.",
         },
         "faq": [
             ["Does an overdraft count as an emergency fund?",
@@ -422,7 +422,7 @@ GUIDES = [
         "h1": "No-spend challenge: rules, variations, results",
         "teaser": "Collect days without spending – with clear rules instead of guilt.",
         "answer": "**In a no-spend challenge you don't spend money on non-essentials for a set time.** Fixed costs keep running, and groceries from a list are usually allowed. What makes it work: rules you write down beforehand – and a number at the end that shows what it achieved.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "December 2026",
         "related": ["impulse", "envelope", "habit"],
         "sections": [
             ["variations", "Three variations", [
@@ -461,10 +461,10 @@ GUIDES = [
         "app": {
             "h2": "See no-spend days in Simple Household Budget",
             "body": [
-                "The analysis shows a chart by day. Days without spending show only a small pale dot instead of a bar – so you see your no-spend days at a glance, without a separate tally. Use the arrows in the analysis to compare **Spent** with the previous period.",
+                "The analysis shows a chart by day. Days without spending show only a small pale dot instead of a bar – so you see your no-spend days at a glance, without a separate tally. Tap a day to see its total. Use the arrows in the analysis to compare **Spent** with the previous period.",
                 "The bar on the home screen shows how much of the month's money is spent and how far along the month is. In a no-spend month the fill stays well behind the mark.",
             ],
-            "shot": "en-summary.webp",
+            "shot": "en-days.webp",
             "alt": "Simple Household Budget: analysis with a daily chart in which days without spending show only a dot.",
         },
         "faq": [
@@ -485,7 +485,7 @@ GUIDES = [
         "h1": "Budget categories: which, how many, what for",
         "teaser": "A lean category list with examples – and when you can do without.",
         "answer": "**For everyday spending eight to twelve categories are usually enough** – such as groceries, eating out, transport, clothing, health, personal care, hobbies and gifts. Fixed costs like rent and insurance don't need an everyday category; you subtract them first. If you're just starting, you can leave categories out entirely.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "December 2026",
         "related": ["simple", "fixed", "envelope"],
         "sections": [
             ["list", "A lean category list", [
@@ -529,7 +529,7 @@ GUIDES = [
             "h2": "Categories in Simple Household Budget",
             "body": [
                 "The app comes with a lean default list – including Groceries, Eating out, Lunch at work, Transport, Personal care, Health, Clothing & accessories, Gifts and Travel. You can rename and remove categories and add your own. There's deliberately no “Miscellaneous”; there's “No category” instead.",
-                "The category is optional. When you type a description, the app suggests a matching category – from your own earlier entries and a built-in word list, on the device only. There's no breakdown by category; the category is shown under each entry in the history.",
+                "The category is optional. When you type a description, the app suggests a matching category – from your own earlier entries and a built-in word list, on the device only. In the analysis, **Where it went** shows how much you spent per category in the month, the biggest first. Expenses without a category are grouped at the end as “No category”.",
             ],
             "shot": "en-history.webp",
             "alt": "Simple Household Budget: history with expenses by day, each with description and category.",

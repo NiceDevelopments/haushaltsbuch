@@ -8,7 +8,7 @@ impulskäufe vermeiden, wie viel sollte man für miete ausgeben, haushaltsbuch a
 budget planen als freelancer.
 
 Regeln: nur Fakten, die stimmen; Beispielbeträge erfunden; keine Rang- oder Superlativaussagen
-über die App. Die App kann KEINE Auswertung nach Kategorien, keine Umschläge je Kategorie,
+über die App. Seit 0.52 zeigt die Auswertung unter „Wofür“ die Summe je Kategorie und Monat. Die App kann KEINE Umschläge oder Limits je Kategorie, keine Summe je Woche,
 keine Synchronisierung, kein Belegarchiv (das Zettelbild wird nicht gespeichert).
 """
 
@@ -104,7 +104,7 @@ GUIDES = [
         "h1": "Lebensmittel pro Monat: wie viel für 1, 2, 3 oder 4 Personen?",
         "teaser": "Durchschnitt für 1 bis 4 Personen – pro Monat, pro Person, pro Woche.",
         "answer": "**Im Schnitt geben Haushalte in Deutschland im Monat aus: 1 Person 270 €, 2 Personen 505 €, 3 Personen 653 €, 4 Personen 759 €** – für Essen, Getränke und Tabak zusammen, laut Statistischem Bundesamt (Jahr 2024). Pro Person wird es mit jedem weiteren Mitglied günstiger: allein 270 €, zu viert rund 190 € pro Kopf. Ob das zu dir passt, zeigen vier Wochen Aufschreiben.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "Dezember 2026",
         "related": ["daily", "categories", "envelope"],
         "sections": [
             ["warum-nicht-durchschnitt", "Lebensmittel pro Monat: der Durchschnitt für 1 bis 4 Personen", [
@@ -149,8 +149,8 @@ GUIDES = [
         "app": {
             "h2": "Mit dem Einfachen Haushaltsbuch",
             "body": [
-                "Für die vier Messwochen reicht der Betrag und die Kategorie **Lebensmittel**. Tippst du eine Bezeichnung wie „Aldi“ oder „Wocheneinkauf“, schlägt die App die Kategorie selbst vor. Kassenzettel hältst du vor die Kamera, statt sie abzutippen.",
-                "Wie viel du insgesamt pro Tag ausgibst, steht in der Auswertung unter **Pro Tag im Schnitt**. Eine Summe je Kategorie oder Woche rechnet die App nicht aus. Für die vier Messwochen zählst du die Lebensmittel-Einträge im Verlauf selbst zusammen.",
+                "Zum Messen reichen der Betrag und die Kategorie **Lebensmittel**. Tippst du eine Bezeichnung wie „Aldi“ oder „Wocheneinkauf“, schlägt die App die Kategorie selbst vor. Kassenzettel hältst du vor die Kamera, statt sie abzutippen.",
+                "Wie viel du im Monat für Lebensmittel ausgegeben hast, steht in der Auswertung unter **Wofür**: jede Kategorie mit ihrem Betrag. Am einfachsten misst du deshalb einen ganzen Monat statt vier Wochen, dann rechnet die App die Summe für dich aus. Eine Summe je Woche zeigt sie nicht.",
             ],
             "shot": "de-kassenzettel.webp",
             "alt": "Einfaches Haushaltsbuch: Die Kamera liest einen Kassenzettel, die Summenzeile ist markiert.",
@@ -241,7 +241,7 @@ GUIDES = [
         "h1": "Kakeibo: das japanische Haushaltsbuch in vier Fragen",
         "teaser": "Vier Fragen, vier Kategorien, ein Rückblick am Monatsende.",
         "answer": "**Kakeibo ist ein japanisches Haushaltsbuch, das mit vier Fragen arbeitet: Wie viel Geld habe ich? Wie viel will ich sparen? Wie viel gebe ich aus? Was kann ich besser machen?** Ausgaben landen in vier Kategorien – Grundbedarf, Wünsche, Kultur, Unerwartetes. Der Kern ist der ehrliche Rückblick am Monatsende, nicht die Tabelle.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "Dezember 2026",
         "related": ["simple", "categories", "habit"],
         "sections": [
             ["herkunft", "Woher Kakeibo kommt", [
@@ -280,8 +280,8 @@ GUIDES = [
         "app": {
             "h2": "Kakeibo mit dem Einfachen Haushaltsbuch",
             "body": [
-                "Frage 1 und 2 beantwortet die Einrichtung: Einkommen und Fixkosten eintragen, die Sparrate als festen Posten dazu. Frage 3 ist jede gespeicherte Ausgabe. Die vier Kakeibo-Kategorien kannst du als eigene Kategorien anlegen, wenn dir die Vorgaben zu fein sind. Eine Summe je Kategorie rechnet die App nicht aus – die vier Kakeibo-Summen zählst du am Monatsende im Verlauf selbst zusammen.",
-                "Für Frage 4 zeigt die Auswertung den Monat in drei Zahlen: ausgegeben, übrig, pro Tag im Schnitt. Den Rückblick selbst schreibst du am besten weiter von Hand.",
+                "Frage 1 und 2 beantwortet die Einrichtung: Einkommen und Fixkosten eintragen, die Sparrate als festen Posten dazu. Frage 3 ist jede gespeicherte Ausgabe. Die vier Kakeibo-Kategorien kannst du als eigene Kategorien anlegen, wenn dir die Vorgaben zu fein sind. Die Summen dazu stehen in der Auswertung unter **Wofür** – du musst am Monatsende nichts zusammenzählen.",
+                "Für Frage 4 blätterst du in der Auswertung mit dem Pfeil zum vorigen Monat und vergleichst, was sich verändert hat. Den Rückblick selbst schreibst du am besten weiter von Hand.",
             ],
         },
         "faq": [
@@ -303,7 +303,7 @@ GUIDES = [
         "h1": "Notgroschen: wie hoch, wie aufbauen, wo parken?",
         "teaser": "Die Höhe aus deinen eigenen Ausgaben berechnen und Schritt für Schritt ansparen.",
         "answer": "**Die Verbraucherzentrale nennt als Faustregel zwei bis drei Monatsgehälter; wer mit den Ausgaben rechnet, landet meist bei drei bis sechs Monatsausgaben.** Rechne dafür deine Fixkosten plus das Nötigste für den Alltag zusammen – bei 1.150 € Fixkosten und 450 € Lebensnotwendigem sind das 1.600 € im Monat, also 4.800 bis 9.600 €. Parke das Geld getrennt vom Girokonto, aber jederzeit verfügbar, zum Beispiel auf einem Tagesgeldkonto.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "Dezember 2026",
         "related": ["fixed", "yearly", "lowincome"],
         "sections": [
             ["wofuer", "Wofür der Notgroschen da ist", [
@@ -342,11 +342,11 @@ GUIDES = [
         "app": {
             "h2": "Den Monatsbedarf aus dem Einfachen Haushaltsbuch ablesen",
             "body": [
-                "Die Auswertung zeigt unter **Zusammensetzung**, wie hoch Einnahmen und Fixkosten sind. Die Fixkosten sind der größte Teil deines Monatsbedarfs – eine eingetragene Sparrate ziehst du davon ab, sie ist kein Bedarf. Für den Alltag ist **Pro Tag** mal 30 die Obergrenze; im Notfall kämst du mit weniger aus.",
+                "Die Auswertung zeigt unter **Zusammensetzung**, wie hoch Einnahmen und Fixkosten sind. Die Fixkosten sind der größte Teil deines Monatsbedarfs – eine eingetragene Sparrate ziehst du davon ab, sie ist kein Bedarf. Für den Alltag blätterst du zum letzten vollen Monat: **Ausgegeben** ist die Obergrenze, und unter **Wofür** siehst du, worauf du im Notfall verzichten könntest.",
                 "Die Sparrate für den Notgroschen trägst du als festen Posten bei den Fixkosten ein; legst du ihn später an, wählst du, ob er **Schon diesen Monat** oder **Ab nächstem Monat** zählt.",
             ],
             "shot": "de-auswertung.webp",
-            "alt": "Einfaches Haushaltsbuch: Auswertung mit Ausgegeben, Übrig, Pro Tag und der Zusammensetzung aus Einnahmen und Fixkosten.",
+            "alt": "Einfaches Haushaltsbuch: Auswertung mit Ausgegeben, Übrig, Noch pro Tag und den Ausgaben je Kategorie.",
         },
         "faq": [
             ["Zählt der Dispo als Notgroschen?",
@@ -422,7 +422,7 @@ GUIDES = [
         "h1": "No-Spend-Challenge: Regeln, Varianten, Ergebnis",
         "teaser": "Tage ohne Ausgaben sammeln – mit klaren Regeln statt schlechtem Gewissen.",
         "answer": "**Bei einer No-Spend-Challenge gibst du für eine bestimmte Zeit kein Geld für Nicht-Notwendiges aus.** Fixkosten laufen weiter, und meist sind auch Lebensmittel nach Einkaufsliste erlaubt. Entscheidend sind Regeln, die du vorher aufschreibst – und eine Zahl am Ende, die zeigt, was es gebracht hat.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "Dezember 2026",
         "related": ["impulse", "envelope", "habit"],
         "sections": [
             ["varianten", "Drei Varianten", [
@@ -464,10 +464,10 @@ GUIDES = [
         "app": {
             "h2": "No-Spend-Tage im Einfachen Haushaltsbuch sehen",
             "body": [
-                "Die Auswertung zeigt ein Diagramm nach Tagen. Tage ohne Ausgabe erscheinen darin nur als blasser Punkt statt eines Balkens – so siehst du deine No-Spend-Tage auf einen Blick, ohne extra Strichliste. Mit dem Pfeil oben in der Auswertung blätterst du zum vorigen Zeitraum und vergleichst **Ausgegeben**.",
+                "Die Auswertung zeigt ein Diagramm nach Tagen. Tage ohne Ausgabe erscheinen darin nur als blasser Punkt statt eines Balkens – so siehst du deine No-Spend-Tage auf einen Blick, ohne extra Strichliste. Tippst du auf einen Tag, siehst du seine Summe. Mit dem Pfeil oben in der Auswertung blätterst du zum vorigen Zeitraum und vergleichst **Ausgegeben**.",
                 "Der Balken auf dem Startbildschirm zeigt, wie viel vom Monatsgeld ausgegeben ist und wie weit der Monat ist. In einem No-Spend-Monat bleibt die Füllung deutlich hinter dem Strich.",
             ],
-            "shot": "de-auswertung.webp",
+            "shot": "de-tage.webp",
             "alt": "Einfaches Haushaltsbuch: Auswertung mit Tagesdiagramm, in dem Tage ohne Ausgaben als blasser Punkt erscheinen.",
         },
         "faq": [
@@ -489,7 +489,7 @@ GUIDES = [
         "h1": "Haushaltsbuch-Kategorien: welche, wie viele, wofür",
         "teaser": "Eine schlanke Kategorienliste mit Beispielen – und wann man ganz ohne auskommt.",
         "answer": "**Für die Alltagsausgaben reichen meist acht bis zwölf Kategorien** – etwa Lebensmittel, Essen gehen, Mobilität, Kleidung, Gesundheit, Pflege, Freizeit und Geschenke. Fixkosten wie Miete und Versicherungen bekommen keine eigene Alltagskategorie, sie werden vorher abgezogen. Wer gerade erst anfängt, kann Kategorien auch ganz weglassen.",
-        "updated": U, "updated_label": UL,
+        "updated": "2026-12-27", "updated_label": "Dezember 2026",
         "related": ["groceries", "simple", "fixed", "envelope"],
         "sections": [
             ["liste", "Eine schlanke Kategorienliste", [
@@ -533,7 +533,7 @@ GUIDES = [
             "h2": "Kategorien im Einfachen Haushaltsbuch",
             "body": [
                 "Die App bringt eine schlanke Vorgabeliste mit – unter anderem Lebensmittel, Essen gehen, Arbeit Essen, Mobilität, Pflege, Gesundheit, Kleidung & Accessoires, Geschenke und Reisen. Du kannst Kategorien umbenennen, löschen und eigene anlegen. Ein „Sonstiges“ gibt es bewusst nicht, dafür „Ohne Kategorie“.",
-                "Die Kategorie ist freiwillig. Tippst du eine Bezeichnung, schlägt die App eine passende Kategorie vor – aus deinen früheren Einträgen und einer eingebauten Wortliste, nur auf dem Gerät. Eine Auswertung nach Kategorien gibt es nicht; die Kategorie steht im Verlauf bei jedem Eintrag.",
+                "Die Kategorie ist freiwillig. Tippst du eine Bezeichnung, schlägt die App eine passende Kategorie vor – aus deinen früheren Einträgen und einer eingebauten Wortliste, nur auf dem Gerät. In der Auswertung steht unter **Wofür**, wie viel du im Monat je Kategorie ausgegeben hast, die größte zuerst. Ausgaben ohne Kategorie stehen dort gesammelt am Ende als „Ohne Kategorie“.",
             ],
             "shot": "de-verlauf.webp",
             "alt": "Einfaches Haushaltsbuch: Verlauf mit Ausgaben nach Tagen, jeweils mit Bezeichnung und Kategorie.",

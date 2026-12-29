@@ -55,7 +55,7 @@ C = {
             ["es-home.webp", "Pantalla principal: «Disponible 1.222,65 €» en grande con una barra; debajo, el importe 4,20 € ya escrito, los campos Categoría y Descripción, el teclado numérico y el botón verde Guardar."],
             ["es-receipt.webp", "La cámara lee un ticket; la línea del total, «TOTAL EUR 22,42», aparece resaltada en verde."],
             ["es-history.webp", "Historial en modo oscuro: los gastos por día, con descripción, categoría e importe."],
-            ["es-summary.webp", "Análisis: Gastado 380,55 €, Disponible 1.218,45 €, Por día 31,71 € de media, un gráfico por día y el desglose en ingresos, gastos fijos y para gastar."],
+            ["es-summary.webp", "Análisis: Gastado 376,35 €, Disponible 1.222,65 €, Queda por día 64,35 €. Debajo, «En qué se fue» con el total por categoría, por ejemplo Comida 136,10 € y Pedidos 89,00 €."],
         ],
         "features": [
             {"kicker": "Apuntar", "h2": "Un gasto en dos toques",
@@ -70,9 +70,9 @@ C = {
              "body": ["Alquiler, luz, seguros, suscripciones: al configurarla, la app te los pregunta uno por uno; si no tienes alguno, lo dejas vacío. Los gastos anuales, como un seguro, llevan su fecha de vencimiento.",
                       "A partir de ahí la app descuenta sola tus gastos fijos cada mes. El número grande de la pantalla principal es lo que de verdad te queda. También tiene en cuenta los gastos que llegan solo cada pocos meses, por ejemplo «cada 3 meses»."],
              "shot": "meter"},
-            {"kicker": "Análisis", "h2": "Todo el mes en tres números",
-             "body": ["Gastado, disponible y media por día. Además, un gráfico por día y el desglose de tu mes: ingresos, gastos fijos, para gastar.",
-                      "Sin paneles ni doce gráficos. Si quieres, lo que sobra pasa al mes siguiente: al final de tu segundo mes, la app te lo pregunta una vez."],
+            {"kicker": "Análisis", "h2": "Mira en qué se va tu dinero",
+             "body": ["Tres números del mes en curso: gastado, disponible y cuánto te queda por día hasta fin de mes. Si usas categorías, debajo ves en qué se fue el dinero: cada categoría con su importe, la mayor primero.",
+                      "También hay un gráfico por día: toca un día y verás su total. Si quieres, lo que sobra pasa al mes siguiente: al final de tu segundo mes, la app te lo pregunta una vez."],
              "shot": "es-summary.webp"},
         ],
         "simple": {
